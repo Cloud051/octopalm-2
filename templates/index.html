@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Octopalm — Top 100 Anime Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v='2') }}">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="header-left">
+      <a href="#top" class="brand-link" aria-label="Octopalm Home">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Octopalm" class="brand-logo">
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#news" class="nav-link">News</a>
+        <a href="#popular" class="nav-link">Popular</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+    </div>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="search-toggle" aria-label="Search Top 100 anime" aria-expanded="false" aria-controls="search-drawer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </button>
+      <button type="button" class="icon-btn" id="bookmarks-toggle" aria-label="Open saved bookmarks" aria-expanded="false" aria-controls="bookmarks-drawer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path>
+        </svg>
+        <span class="bookmark-count" id="bookmark-count" {% if not bookmarked_anime %}hidden{% endif %}>{{ bookmarked_anime | length }}</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="search-drawer" id="search-drawer" aria-label="Search catalog">
+    <div class="search-inner">
+      <form class="search-form" id="search-form" role="search">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search Top 100 by title, genre, studio, or synopsis..."
+          autocomplete="off"
+          aria-label="Search anime"
+        >
+        <button type="button" class="close-btn" id="search-close" aria-label="Close search">&times;</button>
+      </form>
+      <div class="search-meta-row">
+        <span id="search-status">Type to filter {{ total_count }} stored anime in SQLite</span>
+        <span>ESC to close</span>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </section>
+
+  <section class="hero" aria-label="Octopalm Hero">
+    <div class="hero-content">
+      <div class="hero-lockup">
+        <h1 class="hero-title">Octopalm</h1>
+        <p class="hero-desc">
+          One hundred landmarks of Japanese animation, anchored in a quiet midnight archive. Step through the Top 100, read every synopsis, and keep what stays with you.
+        </p>
+        <div class="hero-footer-row">
+          <a href="#select-anime" class="hero-cta">
+            <span>Explore Top 100</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
+          <span class="hero-stat tabular">{{ total_count }} ranked titles &middot; {{ data_source }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="showcase-section" id="select-anime" aria-labelledby="select-anime-heading">
+      <div class="container">
+        <div class="section-header-row carousel-shell-header">
+          <h2 class="section-heading" id="select-anime-heading">Select an Anime</h2>
+          <div class="carousel-telemetry">
+            <span class="tabular" id="carousel-range">01&ndash;05 / {{ '%02d' % total_count }}</span>
+            <div class="carousel-meter" aria-hidden="true">
+              <div class="carousel-meter-fill" id="carousel-meter-fill"></div>
+            </div>
+            <span class="tabular">Step &plusmn;2</span>
+          </div>
+        </div>
+
+        {% if top_anime %}
+        <div class="carousel-shell" id="carousel-shell">
+          <button type="button" class="carousel-arrow" id="carousel-prev" aria-label="Previous 2 anime" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="carousel-viewport" tabindex="0" id="carousel-viewport" aria-roledescription="carousel" aria-label="Top 100 Anime">
+            <div class="carousel-track" id="carousel-track">
+              {% for anime in top_anime %}
+              <article
+                class="anime-card"
+                tabindex="0"
+                data-mal-id="{{ anime.mal_id }}"
+                aria-label="Rank {{ anime.rank }}: {{ anime.title }}"
+              >
+                <div class="poster-box">
+                  <img
+                    src="{{ anime.image_url }}"
+                    alt="{{ anime.title }} poster"
+                    {% if loop.index > 7 %}loading="lazy"{% endif %}
+                  >
+                  <div class="poster-overlay">
+                    <div class="overlay-top">
+                      <h3 class="overlay-title">{{ anime.title }}</h3>
+                      <div class="overlay-score tabular">
+                        {% if anime.score is not none %}{{ '%.2f' % anime.score }}{% else %}N/A{% endif %} &#9733;
+                        {% if anime.scored_by %}({{ anime.scored_by }}){% endif %}
+                      </div>
+                      <div class="overlay-season">
+                        {% if anime.season %}{{ anime.season }}{% elif anime.anime_type %}{{ anime.anime_type }}{% endif %}
+                        {% if anime.year %}&middot; {{ anime.year }}{% endif %}
+                      </div>
+                      <p class="overlay-synopsis">{{ anime.synopsis }}</p>
+                    </div>
+                    <div class="overlay-actions">
+                      <button
+                        type="button"
+                        class="card-bookmark-btn {% if anime.bookmarked %}is-saved{% endif %}"
+                        data-bookmark-btn="{{ anime.mal_id }}"
+                        aria-label="{% if anime.bookmarked %}Remove {{ anime.title }} from bookmarks{% else %}Bookmark {{ anime.title }}{% endif %}"
+                        aria-pressed="{{ 'true' if anime.bookmarked else 'false' }}"
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path>
+                        </svg>
+                      </button>
+                      <span class="overlay-open-hint">Details &rarr;</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-title">{{ anime.title }}</div>
+              </article>
+              {% endfor %}
+            </div>
+          </div>
+
+          <button type="button" class="carousel-arrow" id="carousel-next" aria-label="Next 2 anime">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+        {% else %}
+        <p class="section-sub">No anime records are loaded yet. Use Sync from Jikan below to populate the Top 100 database.</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="editorial-section" id="news" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-heading" id="news-heading">News &amp; Seasonal Watch</h2>
+            <p class="section-sub">Currently airing and recent standouts tracked inside the Top 100 database sync.</p>
+          </div>
+          <div class="news-header-actions">
+            <span class="hero-stat tabular" id="sync-timestamp">
+              {% if last_synced %}Synced {{ last_synced[:10] }}{% else %}Local SQLite{% endif %}
+            </span>
+            <button type="button" class="sync-btn" id="sync-btn">Refresh Sync</button>
+          </div>
+        </div>
+
+        <div class="news-grid">
+          {% for item in news_highlights %}
+          <button type="button" class="news-item" data-open-detail="{{ item.mal_id }}">
+            <div>
+              <div class="news-meta tabular">
+                <span>{{ item.status or 'Featured' }}</span>
+                <span>#{{ '%02d' % item.rank }} &middot; {% if item.year %}{{ item.year }}{% else %}{{ item.anime_type or 'TV' }}{% endif %}</span>
+              </div>
+              <h3 class="news-title">{{ item.title }}</h3>
+              <p class="news-excerpt">{{ item.synopsis }}</p>
+            </div>
+            <div class="news-foot tabular">
+              {% if item.score is not none %}{{ '%.2f' % item.score }} &#9733;{% endif %}
+              {% if item.studios %} &middot; {{ item.studios | join(', ') }}{% endif %}
+            </div>
+          </button>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="popular" aria-labelledby="popular-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-heading" id="popular-heading">Popular</h2>
+            <p class="section-sub">Most followed series within the Top 100 ranked by total MyAnimeList members.</p>
+          </div>
+        </div>
+
+        <div class="popular-list">
+          {% for item in popular_anime %}
+          <button type="button" class="popular-row" data-open-detail="{{ item.mal_id }}">
+            <span class="popular-rank tabular">#{{ '%02d' % loop.index }}</span>
+            <img src="{{ item.image_url }}" alt="{{ item.title }}" class="popular-thumb" loading="lazy">
+            <div class="popular-info">
+              <div class="popular-title">{{ item.title }}</div>
+              <div class="popular-genres">{{ item.genres | join(' · ') if item.genres else item.anime_type }}</div>
+            </div>
+            <div class="popular-metrics tabular">
+              <div>{% if item.score is not none %}{{ '%.2f' % item.score }}{% else %}N/A{% endif %} &#9733;</div>
+              <div class="popular-members">{{ '{:,}'.format(item.members or 0) }} members</div>
+            </div>
+          </button>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 class="section-heading" id="about-heading">About Octopalm</h2>
+            <p>
+              Octopalm is a minimalist anime discovery archive built around clarity and atmosphere. Rather than hammering external APIs on every page view, a Python ingestion pipeline powered by Requests fetches the Top 100 entries (attempting Jikan v4 first, with live AniList GraphQL fallback when Jikan is offline) and persists them into a local SQLite database.
+            </p>
+            <p>
+              Flask serves the stored catalog directly into HTML templates and exposes lightweight JSON endpoints for real-time search, detailed metadata inspection, and persistent personal bookmarks.
+            </p>
+          </div>
+          <div class="about-specs">
+            <div class="spec-row">
+              <span class="spec-label">DATA SOURCE</span>
+              <span class="spec-value">{{ data_source }}</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">INGESTION</span>
+              <span class="spec-value">Python Requests &rarr; JSON + SQLite</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">WEB SERVER</span>
+              <span class="spec-value">Flask + Jinja2</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">CATALOG WINDOW</span>
+              <span class="spec-value tabular">5 visible / Top {{ total_count }} (Step 2)</span>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>Octopalm &middot; Nocturnal Harbor Archive</span>
+          <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <aside class="bookmarks-drawer" id="bookmarks-drawer" aria-label="Saved bookmarks" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Saved Bookmarks</h2>
+      <button type="button" class="close-btn" id="bookmarks-close" aria-label="Close bookmarks">&times;</button>
+    </div>
+    <div class="drawer-list" id="bookmarks-list"></div>
+  </aside>
+
+  <div class="detail-modal" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title" aria-hidden="true">
+    <div class="detail-dialog">
+      <div class="detail-top">
+        <button type="button" class="close-btn" id="detail-close" aria-label="Close anime details">&times;</button>
+      </div>
+      <div class="detail-body">
+        <img id="detail-poster" class="detail-poster" src="{{ url_for('static', filename='images/logo.png') }}" alt="Selected anime poster">
+        <div>
+          <div class="detail-rank tabular" id="detail-rank"></div>
+          <h2 class="detail-title" id="detail-title"></h2>
+          <div class="detail-subtitle" id="detail-subtitle"></div>
+          <div class="detail-stats tabular" id="detail-stats"></div>
+          <p class="detail-synopsis" id="detail-synopsis"></p>
+          <div class="detail-tags" id="detail-tags"></div>
+          <div class="detail-actions">
+            <button type="button" class="detail-btn" id="detail-bookmark-btn">Bookmark</button>
+            <a id="detail-mal-link" class="detail-btn" href="#" target="_blank" rel="noopener noreferrer">Open on MyAnimeList &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script id="octopalm-data" type="application/json">{{ top_anime | tojson }}</script>
+  <script src="{{ url_for('static', filename='js/app.js', v='2') }}"></script>
+</body>
+</html>

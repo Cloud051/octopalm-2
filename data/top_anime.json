@@ -1,0 +1,4117 @@
+{
+  "source": "AniList GraphQL (Jikan offline fallback)",
+  "synced_at": "2026-12-05T20:26:23.645466+00:00",
+  "count": 100,
+  "data": [
+    {
+      "id": 154587,
+      "idMal": 52991,
+      "title": {
+        "romaji": "Sousou no Frieren",
+        "english": "Frieren: Beyond Journey’s End",
+        "native": "葬送のフリーレン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg"
+      },
+      "averageScore": 90,
+      "popularity": 505032,
+      "favourites": 57677,
+      "episodes": 28,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/154587",
+      "startDate": {
+        "year": 2023,
+        "month": 9,
+        "day": 29
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 114129,
+      "idMal": 39486,
+      "title": {
+        "romaji": "Gintama: THE FINAL",
+        "english": "Gintama: THE VERY FINAL",
+        "native": "銀魂 THE FINAL"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114129-RLgSuh6YbeYx.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx114129-RLgSuh6YbeYx.jpg"
+      },
+      "averageScore": 90,
+      "popularity": 57306,
+      "favourites": 3360,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2021,
+      "format": "MOVIE",
+      "description": "Two years have passed following the Tendoshuu's invasion of the O-Edo Central Terminal. Since then, the Yorozuya have gone their separate ways. Foreseeing Utsuro's return, Gintoki Sakata begins surveying Earth's ley lines for traces of the other man's Altana. After an encounter with the remnants of the Tendoshuu—who continue to press on in search of immortality—Gintoki returns to Edo.\n<br><br>\nLater, the regrouped Shinsengumi and Yorozuya begin an attack on the occupied Central Terminal. With the Altana harvested by the wreckage of the Tendoshuu's ship in danger of detonating, the Yorozuya and their allies fight their enemies while the safety of Edo—and the rest of the world—hangs in the balance. Fulfilling the wishes of their teacher, Shouyou Yoshida's former students unite and relive their pasts one final time in an attempt to save their futures.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/114129",
+      "startDate": {
+        "year": 2021,
+        "month": 1,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20996,
+      "idMal": 28977,
+      "title": {
+        "romaji": "Gintama°",
+        "english": "Gintama Season 3",
+        "native": "銀魂゜"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20996-kBEGEGdeK1r7.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20996-kBEGEGdeK1r7.jpg"
+      },
+      "averageScore": 90,
+      "popularity": 121930,
+      "favourites": 6377,
+      "episodes": 51,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2015,
+      "format": "TV",
+      "description": "Gintoki, Shinpachi, and Kagura return as the fun-loving but broke members of the Yorozuya team! Living in an alternate-reality Edo, where swords are prohibited and alien overlords have conquered Japan, they try to thrive on doing whatever work they can get their hands on. However, Shinpachi and Kagura still haven't been paid... Does Gin-chan really spend all that cash playing pachinko?\n\nMeanwhile, when Gintoki drunkenly staggers home one night, an alien spaceship crashes nearby. A fatally injured crew member emerges from the ship and gives Gintoki a strange, clock-shaped device, warning him that it is incredibly powerful and must be safeguarded. Mistaking it for his alarm clock, Gintoki proceeds to smash the device the next morning and suddenly discovers that the world outside his apartment has come to a standstill. With Kagura and Shinpachi at his side, he sets off to get the device fixed; though, as usual, nothing is ever that simple for the Yorozuya team.\n\nFilled with tongue-in-cheek humor and moments of heartfelt emotion, Gintama's fourth season finds Gintoki and his friends facing both their most hilarious misadventures and most dangerous crises yet.\n\n<br></br>(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/20996",
+      "startDate": {
+        "year": 2015,
+        "month": 4,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5114,
+      "idMal": 5114,
+      "title": {
+        "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+        "english": "Fullmetal Alchemist: Brotherhood",
+        "native": "鋼の錬金術師 FULLMETAL ALCHEMIST"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5114-nSWCgQlmOMtj.jpg"
+      },
+      "averageScore": 90,
+      "popularity": 749157,
+      "favourites": 69905,
+      "episodes": 64,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2009,
+      "format": "TV",
+      "description": "\"In order for something to be obtained, something of equal value must be lost.\"\n<br><br>\nAlchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist.\n<br><br>\nThree years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/5114",
+      "startDate": {
+        "year": 2009,
+        "month": 4,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "bones"
+          }
+        ]
+      }
+    },
+    {
+      "id": 189046,
+      "idMal": 61316,
+      "title": {
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+        "english": "Re:ZERO -Starting Life in Another World- Season 4",
+        "native": "Re:ゼロから始める異世界生活 4th season"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189046-yaHWtS5FII46.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189046-yaHWtS5FII46.jpg"
+      },
+      "averageScore": 90,
+      "popularity": 161049,
+      "favourites": 10204,
+      "episodes": 19,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "In the deadly battle at Priestella, Subaru and his allies emerged victorious, but at great cost. As Subaru searches for a way to save Rem, Crusch, and Julius, he learns of a \"wise woman,\" Shaula, an all-seeing being said to possess every form of knowledge, who resides at the Pleiades Watchtower. Subaru and his crew must brave the uncharted Auguria Dunes to reclaim what was lost.\n<br><br>\n(Source: Crunchyroll)\n<br><br>\n<i>Note: Lucca Comics & Games pre-screened episode 1 early on November 1, 2025, prior to the Japanese television broadcast on July 8th, 2026.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Romance",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/189046",
+      "startDate": {
+        "year": 2026,
+        "month": 4,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "WHITE FOX"
+          }
+        ]
+      }
+    },
+    {
+      "id": 171627,
+      "idMal": 57555,
+      "title": {
+        "romaji": "Chainsaw Man: Reze-hen",
+        "english": "Chainsaw Man – The Movie: Reze Arc",
+        "native": "チェンソーマン レゼ篇"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171627-ZN9D7P46yHnw.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171627-ZN9D7P46yHnw.png"
+      },
+      "averageScore": 90,
+      "popularity": 258781,
+      "favourites": 19808,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2025,
+      "format": "MOVIE",
+      "description": "Denji became “Chainsaw Man”, a boy with a devil’s heart, and is now part of Special Division 4’s devil hunters. After a date with Makima, the woman of his dreams, Denji takes shelter from the rain. There he meets Reze, a girl who works in a café.<br><br>\n\n(Source: MAPPA CHANNEL)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Romance",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/171627",
+      "startDate": {
+        "year": 2025,
+        "month": 9,
+        "day": 19
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 104578,
+      "idMal": 38524,
+      "title": {
+        "romaji": "Shingeki no Kyojin Season 3 Part 2",
+        "english": "Attack on Titan Season 3 Part 2",
+        "native": "進撃の巨人 Season３ Part.2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 628288,
+      "favourites": 30002,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2019,
+      "format": "TV",
+      "description": "The battle to retake Wall Maria begins now! With Eren’s new hardening ability, the Scouts are confident they can seal the wall and take back Shiganshina District. If they succeed, Eren can finally unlock the secrets of the basement—and the world. But danger lies in wait as Reiner, Bertholdt, and the Beast Titan have plans of their own. Could this be humanity’s final battle for survival?<br>\n<br>\n(Source: Funimation)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "siteUrl": "https://anilist.co/anime/104578",
+      "startDate": {
+        "year": 2019,
+        "month": 4,
+        "day": 29
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "WIT STUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "id": 182469,
+      "idMal": 60022,
+      "title": {
+        "romaji": "ONE PIECE FAN LETTER",
+        "english": "ONE PIECE FAN LETTER",
+        "native": "ONE PIECE FAN LETTER"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182469-JQ808NBPxmgn.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182469-JQ808NBPxmgn.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 61214,
+      "favourites": 3398,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2024,
+      "format": "SPECIAL",
+      "description": "Two years after the Paramount War, the Straw Hats are about to reunite on the Sabaody Archipelago. At the same time, a girl who is head over heels for Nami is trying to hand a fan letter to her before the group leaves the island.<br>\n<br>\n(Source: Crunchyroll)<br>\n<br>\n<i>Note: This work commemorates the 25th anniversary of the ONE PIECE anime through an animated adaptation of the \"ONE PIECE novel Mugiwara Stories\" light novel.</i>",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/182469",
+      "startDate": {
+        "year": 2024,
+        "month": 10,
+        "day": 20
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Toei Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9253,
+      "idMal": 9253,
+      "title": {
+        "romaji": "Steins;Gate",
+        "english": "Steins;Gate",
+        "native": "シュタインズ・ゲート"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9253-tIUXF2gfU8Sg.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9253-tIUXF2gfU8Sg.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 611254,
+      "favourites": 54758,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2011,
+      "format": "TV",
+      "description": "Self-proclaimed mad scientist Okabe Rintarou lives in a small room in Akihabara, where he invents \"future gadgets\" with fellow lab members Shiina Mayuri, his air-headed childhood friend, and Hashida Itaru, an otaku hacker. The three pass the time by tinkering with their latest creation, a \"Phone Microwave\" that can be controlled through text messages. \n<br><br>\nThe lab members soon face a string of mysterious incidents that lead to a game-changing discovery: the Phone Microwave can send emails to the past and thus alter history. Adapted from the critically acclaimed visual novel by 5pb. and Nitroplus, Steins;Gate takes Okabe to the depths of scientific theory and human despair as he faces the dire consequences of changing the past.",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/9253",
+      "startDate": {
+        "year": 2011,
+        "month": 4,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "WHITE FOX"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21745,
+      "idMal": 35247,
+      "title": {
+        "romaji": "Owarimonogatari (Ge)",
+        "english": "Owarimonogatari Second Season",
+        "native": "終物語（下）"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21745-VrhhJjZNdBXV.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21745-VrhhJjZNdBXV.png"
+      },
+      "averageScore": 89,
+      "popularity": 125880,
+      "favourites": 7485,
+      "episodes": 7,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2017,
+      "format": "TV",
+      "description": "Third and “Final Season” of the Monogatari Series, part 4/5. Contains the arcs Mayoi Hell, Hitagi Rendezvous, and Ougi Dark from the Owarimonogatari light novels.\n<br><br>\nKoyomi wakes up to see Mayoi Hachikuji before him, the girl who supposedly had gone to the afterlife. She tells Koyomi that they are currently in Avichi, the lowest levels of hell. Koyomi is dubious of how Mayoi knew about the exact timing of his death and which hell he would drop into, when Mayoi tells him that she was there to pick him up by the request of a certain individual.\n<br><br>\n(Source: Aniplex)",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/21745",
+      "startDate": {
+        "year": 2017,
+        "month": 8,
+        "day": 12
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shaft"
+          }
+        ]
+      }
+    },
+    {
+      "id": 124194,
+      "idMal": 42938,
+      "title": {
+        "romaji": "Fruits Basket: The Final",
+        "english": "Fruits Basket The Final Season",
+        "native": "フルーツバスケットThe Final"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx124194-TJlqMMR7BGn9.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx124194-TJlqMMR7BGn9.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 180811,
+      "favourites": 11468,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2021,
+      "format": "TV",
+      "description": "After last season’s revelations, the Soma family moves forward, but the emotional chains that bind them are not easily broken. Unable to admit why she wants the cure, Tohru wrestles with the truth, aware that time is running out for someone close.\n<br><br>\nAnd a secret still lurks that could break another’s heart. But hope is not lost—a clue to the curse is found. Could their imprisonment’s end be near?<br><br>\n(Source: Funimation)<br><br>\n<i>Note: This season premiered on Funimation and AnimeLab on March 20, 2021. The Japanese broadcast started two weeks later on April 6, 2021.</i>",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/124194",
+      "startDate": {
+        "year": 2021,
+        "month": 4,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "TMS Entertainment"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11061,
+      "idMal": 11061,
+      "title": {
+        "romaji": "HUNTER×HUNTER (2011)",
+        "english": "Hunter x Hunter (2011)",
+        "native": "HUNTER×HUNTER (2011)"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11061-y5gsT1hoHuHw.png"
+      },
+      "averageScore": 89,
+      "popularity": 863386,
+      "favourites": 92069,
+      "episodes": 148,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2011,
+      "format": "TV",
+      "description": "A Hunter is one who travels the world doing all sorts of dangerous tasks. From capturing criminals to searching deep within uncharted lands for any lost treasures. Gon is a young boy whose father disappeared long ago, being a Hunter. He believes if he could also follow his father's path, he could one day reunite with him.<br><br>\nAfter becoming 12, Gon leaves his home and takes on the task of entering the Hunter exam, notorious for its low success rate and high probability of death to become an official Hunter. He befriends the revenge-driven Kurapika, the doctor-to-be Leorio and the rebellious ex-assassin Killua in the exam, with their friendship prevailing throughout the many trials and threats they come upon taking on the dangerous career of a Hunter.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/11061",
+      "startDate": {
+        "year": 2011,
+        "month": 10,
+        "day": 2
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15417,
+      "idMal": 15417,
+      "title": {
+        "romaji": "Gintama': Enchousen",
+        "english": "Gintama Season 2 Part 2",
+        "native": "銀魂’延長戦"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15417-Uc2uNdWEixwi.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15417-Uc2uNdWEixwi.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 85943,
+      "favourites": 2093,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2012,
+      "format": "TV",
+      "description": "While Gintoki Sakata was away, the Yorozuya found themselves a new leader: Kintoki, Gintoki's golden-haired doppelganger. In order to regain his former position, Gintoki will need the help of those around him, a troubling feat when no one can remember him! Between Kintoki and Gintoki, who will claim the throne as the main character?\n<br><br>\nIn addition, Yorozuya make a trip back down to red-light district of Yoshiwara to aid an elderly courtesan in her search for her long-lost lover. Although the district is no longer in chains beneath the earth's surface, the trio soon learn of the tragic backstories of Yoshiwara's inhabitants that still haunt them. With flashback after flashback, this quest has Yorozuya witnessing everlasting love and protecting it as best they can with their hearts and souls.\n<br><br>\n<i>Gintama'</i>: Enchousen includes moments of action-packed intensity along with their usual lighthearted, slapstick humor for Gintoki and his friends.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/15417",
+      "startDate": {
+        "year": 2012,
+        "month": 10,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Sunrise"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2921,
+      "idMal": 2921,
+      "title": {
+        "romaji": "Ashita no Joe 2",
+        "english": "Tomorrow's Joe 2",
+        "native": "あしたのジョー２"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2921-PxFepBRCGD0K.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2921-PxFepBRCGD0K.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 22782,
+      "favourites": 2288,
+      "episodes": 47,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 1980,
+      "format": "TV",
+      "description": "Yabuki Joe is left downhearted and hopeless after a certain tragic event. In attempt to put the past behind him, Joe leaves the gym behind and begins wandering. On his travels he comes across the likes of Wolf Kanagushi and Goromaki Gondo, men who unintentionally fan the dying embers inside him, leading him to putting his wanderings to an end. His return home puts Joe back on the path to boxing, but unknown to himself and his trainer, he now suffers deep-set issues holding him back from fighting. In attempt to quell those issues, Carlos Rivera, a world renowned boxer is invited from Venezuela to help Joe recover.\n",
+      "genres": [
+        "Action",
+        "Drama",
+        "Slice of Life",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/2921",
+      "startDate": {
+        "year": 1980,
+        "month": 10,
+        "day": 13
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Tokyo Movie Shinsha"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9969,
+      "idMal": 9969,
+      "title": {
+        "romaji": "Gintama'",
+        "english": "Gintama Season 2",
+        "native": "銀魂’"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9969-0GaRABYVdUcH.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9969-0GaRABYVdUcH.png"
+      },
+      "averageScore": 89,
+      "popularity": 112136,
+      "favourites": 2873,
+      "episodes": 51,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2011,
+      "format": "TV",
+      "description": "After a one-year hiatus, Shinpachi Shimura returns to Edo, only to stumble upon a shocking surprise: Gintoki and Kagura, his fellow Yorozuya members, have become completely different characters! Fleeing from the Yorozuya headquarters in confusion, Shinpachi finds that all the denizens of Edo have undergone impossibly extreme changes, in both appearance and personality. Most unbelievably, his sister Otae has married the Shinsengumi chief and shameless stalker Isao Kondou and is pregnant with their first child.\n<br><br>\nBewildered, Shinpachi agrees to join the Shinsengumi at Otae and Kondou's request and finds even more startling transformations afoot both in and out of the ranks of the the organization. However, discovering that Vice Chief Toushirou Hijikata has remained unchanged, Shinpachi and his unlikely Shinsengumi ally set out to return the city of Edo to how they remember it.\n<br><br>\nWith even more dirty jokes, tongue-in-cheek parodies, and shameless references, Gintama' follows the Yorozuya team through more of their misadventures in the vibrant, alien-filled world of Edo.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/9969",
+      "startDate": {
+        "year": 2011,
+        "month": 4,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Sunrise"
+          }
+        ]
+      }
+    },
+    {
+      "id": 98478,
+      "idMal": 35180,
+      "title": {
+        "romaji": "3-gatsu no Lion 2nd Season",
+        "english": "March comes in like a lion Season 2",
+        "native": "３月のライオン 第2シリーズ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98478-Yua5iL9zbrji.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98478-Yua5iL9zbrji.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 131984,
+      "favourites": 9469,
+      "episodes": 22,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2017,
+      "format": "TV",
+      "description": "Now in his second year of high school, Rei Kiriyama continues pushing through his struggles in the professional shogi world as well as his personal life. Surrounded by vibrant personalities at the shogi hall, the school club, and in the local community, his solitary shell slowly begins to crack. Among them are the three Kawamoto sisters—Akari, Hinata, and Momo—who forge an affectionate and familial bond with Rei. Through these ties, he realizes that everyone is burdened by their own emotional hardships and begins learning how to rely on others while supporting them in return.\n<br><br>\nNonetheless, the life of a professional is not easy. Between tournaments, championships, and title matches, the pressure mounts as Rei advances through the ranks and encounters incredibly skilled opponents. As he manages his relationships with those who have grown close to him, the shogi player continues to search for the reason he plays the game that defines his career.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/98478",
+      "startDate": {
+        "year": 2017,
+        "month": 10,
+        "day": 14
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shaft"
+          }
+        ]
+      }
+    },
+    {
+      "id": 97889,
+      "idMal": 34096,
+      "title": {
+        "romaji": "Gintama.",
+        "english": "Gintama Season 4",
+        "native": "銀魂。"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97889-ytqHdmus9wQi.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97889-ytqHdmus9wQi.jpg"
+      },
+      "averageScore": 89,
+      "popularity": 84383,
+      "favourites": 2071,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2017,
+      "format": "TV",
+      "description": "After joining the resistance against the bakufu, Gintoki and the gang are in hiding, along with Katsura and his Joui rebels. The Yorozuya is soon approached by Nobume Imai and two members of the Kiheitai, who explain that the Harusame pirates have turned against 7th Division Captain Kamui and their former ally Takasugi. The Kiheitai present Gintoki with a job: find Takasugi, who has been missing since his ship was ambushed in a Harusame raid. Nobume also makes a stunning revelation regarding the Tendoushuu, a secret organization pulling the strings of numerous factions, and their leader Utsuro, the shadowy figure with an uncanny resemblance to Gintoki's former teacher.<br>\n<br>\nHitching a ride on Sakamoto's space ship, the Yorozuya and Katsura set out for Rakuyou, Kagura's home planet, where the various factions have gathered and tensions are brewing. Long-held grudges, political infighting, and the Tendoushuu's sinister overarching plan finally culminate into a massive, decisive battle on Rakuyou.<br>\n<br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/97889",
+      "startDate": {
+        "year": 2017,
+        "month": 1,
+        "day": 9
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 125367,
+      "idMal": 43608,
+      "title": {
+        "romaji": "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+        "english": "Kaguya-sama: Love is War -Ultra Romantic-",
+        "native": "かぐや様は告らせたい-ウルトラロマンティック-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx125367-1yuq9NFcQuLI.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx125367-1yuq9NFcQuLI.png"
+      },
+      "averageScore": 89,
+      "popularity": 300985,
+      "favourites": 15868,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "The elite members of Shuchiin Academy's student council continue their competitive day-to-day antics. Council president Miyuki Shirogane clashes daily against vice-president Kaguya Shinomiya, each fighting tooth and nail to trick the other into confessing their romantic love. Kaguya struggles within the strict confines of her wealthy, uptight family, rebelling against her cold default demeanor as she warms to Shirogane and the rest of her friends.<br>\n<br>\nMeanwhile, council treasurer Yuu Ishigami suffers under the weight of his hopeless crush on Tsubame Koyasu, a popular upperclassman who helps to instill a new confidence in him. Miko Iino, the newest student council member, grows closer to the rule-breaking Ishigami while striving to overcome her own authoritarian moral code.<br>\n<br>\nAs love further blooms at Shuchiin Academy, the student council officers drag their outsider friends into increasingly comedic conflicts.<br>\n<br>\n(Source: MAL Rewrite)<br>\n<br>\n<i>Note: The first episode had an advanced screening on April 2, in both New York & Los Angeles.<br>",
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/125367",
+      "startDate": {
+        "year": 2022,
+        "month": 4,
+        "day": 9
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "A-1 Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 116674,
+      "idMal": 41467,
+      "title": {
+        "romaji": "BLEACH: Sennen Kessen-hen",
+        "english": "BLEACH: Thousand-Year Blood War",
+        "native": "BLEACH 千年血戦篇"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx116674-p3zK4PUX2Aag.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx116674-p3zK4PUX2Aag.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 217589,
+      "favourites": 12305,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "Was it all just a coincidence, or was it inevitable?\n<br><br>\nIchigo Kurosaki gained the powers of a Soul Reaper through a chance encounter. As a Substitute\nSoul Reaper, Ichigo became caught in the turmoil of the Soul Society, a place where deceased\nsouls gather. But with help from his friends, Ichigo overcame every challenge to become even\nstronger.\n<br><br>\nWhen new Soul Reapers and a new enemy appear in his hometown of Karakura, Ichigo jumps\nback into the battlefield with his Zanpakuto to help those in need. Meanwhile, the Soul Society\nis observing a sudden surge in the number of Hollows being destroyed in the World of the Living.\nThey also receive separate reports of residents in the Rukon District having gone missing. Finally,\nthe Seireitei, home of the Soul Reapers, comes under attack by a group calling themselves the\nWandenreich.\n<br><br>\nLed by Yhwach, the father of all Quincies, the Wandenreich declare war against the Soul Reapers\nwith the following message: <i>\"Five days from now, the Soul Society will be annihilated by the\nWandenreich.\"</i>\n<br><br>\nThe history and truth kept hidden by the Soul Reapers for a thousand long years is finally brought\nto light.\n<br><br>\nAll things must come to an end as Ichigo Kurosaki's final battle begins!",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/116674",
+      "startDate": {
+        "year": 2022,
+        "month": 10,
+        "day": 11
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Pierrot"
+          }
+        ]
+      }
+    },
+    {
+      "id": 820,
+      "idMal": 820,
+      "title": {
+        "romaji": "Ginga Eiyuu Densetsu",
+        "english": "Legend of the Galactic Heroes",
+        "native": "銀河英雄伝説"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx820-x5dNLNFeKb8B.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx820-x5dNLNFeKb8B.png"
+      },
+      "averageScore": 88,
+      "popularity": 87529,
+      "favourites": 5534,
+      "episodes": 110,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 1988,
+      "format": "OVA",
+      "description": "For decades, the Galactic Empire has been locked in an interstellar war with the Free Planets Alliance, a conflict that involves thousands of spaceships and millions of soldiers on both sides. Two new commanders enter the conflict with great hopes: Imperial Admiral Reinhard von Lohengramm and the FPA's Yang Wen-Li. As they deal with superiors and subordinates, maneuver through complicated political arrangements, plot strategies, and win battles, each will be tested, and ultimately, changed, by the reality of war. <br><br>\n(Source: Anime News Network)",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/820",
+      "startDate": {
+        "year": 1988,
+        "month": 1,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kitty Film"
+          },
+          {
+            "name": "T.P.O"
+          },
+          {
+            "name": "K-Factory"
+          }
+        ]
+      }
+    },
+    {
+      "id": 176301,
+      "idMal": 58514,
+      "title": {
+        "romaji": "Kusuriya no Hitorigoto 2nd Season",
+        "english": "The Apothecary Diaries Season 2",
+        "native": "薬屋のひとりごと 第2期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176301-TIGmldLffQGX.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176301-TIGmldLffQGX.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 221854,
+      "favourites": 11553,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2025,
+      "format": "TV",
+      "description": "Using her wit and vast knowledge of medicines and poisons alike, Maomao played a pivotal role in solving a series of mysteries and conspiracies that plagued the imperial court. Having recently come to terms with the secrets of her parents, she returns to fulfill her normal duties on behalf of the emperor's highest-ranking consorts. Maomao also works alongside the eunuch Jinshi to better the consorts' many ladies-in-waiting, including helping them learn to read.\n<br><br>\nHowever, with the arrival of a merchant caravan comes a new wave of intrigue. A pattern of strange coincidences involving the visitors and their wares unsettles Maomao, driving her to investigate the puzzling circumstances behind the convoy. As dangers from both outside and within threaten the balance between the imperial concubines, Maomao continues to utilize her cunning and medical expertise to keep the women safe from harm.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "siteUrl": "https://anilist.co/anime/176301",
+      "startDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 10
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "TOHO animation STUDIO"
+          },
+          {
+            "name": "OLM"
+          }
+        ]
+      }
+    },
+    {
+      "id": 136430,
+      "idMal": 49387,
+      "title": {
+        "romaji": "VINLAND SAGA SEASON 2",
+        "english": "Vinland Saga Season 2",
+        "native": "ヴィンランド・サガ SEASON2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136430-gsBsJjA7hGh9.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 286825,
+      "favourites": 15934,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "After his father's death and the destruction of his village at the hands of English raiders, Einar wishes for a peaceful life with his family on their newly rebuilt farms. However, fate has other plans: his village is invaded once again. Einar watches helplessly as the marauding Danes burn his lands and slaughter his family. The invaders capture Einar and take him back to Denmark as a slave.\n<br><br>\nEinar clings to his mother's final words to survive. He is purchased by Ketil, a kind slave owner and landlord who promises that Einar can regain his freedom in return for working in the fields. Soon, Einar encounters his new partner in farm cultivation—Thorfinn, a dejected and melancholic slave. As Einar and Thorfinn work together toward their freedom, they are haunted by both sins of the past and the ploys of the present. Yet they carry on, grasping for a glimmer of hope, redemption, and peace in a world that is nothing but unjust and unforgiving.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "siteUrl": "https://anilist.co/anime/136430",
+      "startDate": {
+        "year": 2023,
+        "month": 1,
+        "day": 10
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 185874,
+      "idMal": 60636,
+      "title": {
+        "romaji": "BLEACH: Sennen Kessen-hen - Kashin-tan",
+        "english": "BLEACH: Thousand-Year Blood War - The Calamity",
+        "native": "BLEACH 千年血戦篇-禍進譚-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185874-aU3e6tBT6wwA.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 103938,
+      "favourites": 5020,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "Destruction looms at the end of the Thousand-Year Blood War between the Soul Reapers and Quincies… as the death of the Soul King mirrors the collapse of the Three Worlds, distortions and omens of destruction start to appear in all realms. \n<br><br>\nFierce battles erupt throughout the Wahr Welt between the Thirteen Court Guard Squads and the Royal Guard. Ichigo learns about Uryuu's true intentions and renews his determination to protect the world together, as friends who trust each other. Yhwach has surpassed even his own ability, The Almighty...\n<br><br>\nThe fierce battle for the survival of the Three Worlds approaches its end. Beyond the chaos of calamity, what lies in wait—despair or hope?\n<br><br>\n(Source: VIZ Media, edited)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/185874",
+      "startDate": {
+        "year": 2026,
+        "month": 7,
+        "day": 25
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "PIERROT FILMS"
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "idMal": 19,
+      "title": {
+        "romaji": "MONSTER",
+        "english": "Monster",
+        "native": "MONSTER"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx19-gtMC64182sm4.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx19-gtMC64182sm4.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 354924,
+      "favourites": 25116,
+      "episodes": 74,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2004,
+      "format": "TV",
+      "description": "Dr. Kenzo Tenma is a renowned Japanese brain surgeon working at a leading hospital in Germany. One night, Dr. Tenma risks his reputation and career to save the life of a critically wounded young boy over that of the town mayor who had been planning to support the hospital financially. A string of mysterious murders begin to occur soon after the operation, and Dr. Tenma emerges as the primary suspect despite no incriminating evidence. \n<br><br>\nA doctor is taught to believe that all life is equal; however, when another series of murders occur in the surgeon's vicinity, Dr. Tenma's beliefs are shaken as his actions that night are shown to have much broader consequences than he could have imagined. Leaving behind his life as a surgeon he embarks on a journey across the country to unravel the mystery of the boy he saved.",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/19",
+      "startDate": {
+        "year": 2004,
+        "month": 4,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 195604,
+      "idMal": 61967,
+      "title": {
+        "romaji": "Black Clover 2nd Season",
+        "english": "Black Clover Season 2",
+        "native": "ブラッククローバー 第2期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 117141,
+      "favourites": 4165,
+      "episodes": null,
+      "status": "RELEASING",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/195604",
+      "startDate": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Pierrot"
+          }
+        ]
+      }
+    },
+    {
+      "id": 197474,
+      "idMal": 62277,
+      "title": {
+        "romaji": "Shin Gintama Movie: Yoshiwara Daienjou",
+        "english": "Gintama the Movie 2026: Yoshiwara in Flames",
+        "native": "新劇場版 銀魂 -吉原大炎上-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197474-jTeY1G9gtD8i.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197474-jTeY1G9gtD8i.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 7453,
+      "favourites": 193,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "MOVIE",
+      "description": "Movie remake of the Yoshiwara Enjou arc.\n<br><br>\n\nUpon meeting a young boy named Haruta who makes a living as a pickpocket, Gintoki discovers that he is pickpocketing out of a desire to meet his long-lost mother, Hiwa, Yoshiwara's number one courtesan. Gintoki and his friends venture to Yoshiwara to fulfill Haruta's wish, but standing in their way is Housen, the Night King who rules Yoshiwara.\n<br><br>\n<i>Note: This anime was announced at the \"Gintama Multiverse Festival,\" an event held on August 16th, as part of the \"Gintama 20th Anniversary Project.\" This movie features volumes 25 and 26 of the manga, and the TV anime series spans eight episodes, from episodes 139 to 146.</i>",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/197474",
+      "startDate": {
+        "year": 2026,
+        "month": 2,
+        "day": 13
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4181,
+      "idMal": 4181,
+      "title": {
+        "romaji": "CLANNAD: After Story",
+        "english": "Clannad: After Story",
+        "native": "ＣＬＡＮＮＡＤ ~After Story~ クラナド アフターストーリー"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx4181-zUKE7BZC62OF.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx4181-zUKE7BZC62OF.png"
+      },
+      "averageScore": 88,
+      "popularity": 228713,
+      "favourites": 17002,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2008,
+      "format": "TV",
+      "description": "A few months have passed since Tomoya declared his love to Nagisa, and his life keeps moving forward as he continues to meet a variety of new people, expanding his world in the process. While Tomoya's world continues to expand, his and Nagisa's relationship is entering a new phase, and neither of them is quite sure where it will take them. Through his relationship with Nagisa, Tomoya begins to understand the meaning and importance of family.<br>\n<br>\nBut as Tomoya and Nagisa begin a family of their own, they are faced with many hardships along the way in Clannad: After Story<br>\n<br>\n(Source: Sentai Filmworks, edited)<br>\n<br>\n<i>Note: Includes 2 un-numbered 'extra' and 'summary' episodes that aired at the end of the series.</i>",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/4181",
+      "startDate": {
+        "year": 2008,
+        "month": 10,
+        "day": 3
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17074,
+      "idMal": 17074,
+      "title": {
+        "romaji": "Monogatari Series: Second Season",
+        "english": "Monogatari Series Second Season",
+        "native": "〈物語〉シリーズ セカンドシーズン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17074-xMhVAZsEDH66.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx17074-xMhVAZsEDH66.png"
+      },
+      "averageScore": 88,
+      "popularity": 174719,
+      "favourites": 11063,
+      "episodes": 26,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2013,
+      "format": "TV",
+      "description": "Second season of the Monogatari Series, part 1/2. Contains the arcs Tsubasa Tiger, Mayoi Jiangshi, Nadeko Medusa, Shinobu Time, and Hitagi End, from the Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari light novels, respectively.\n<br><br>\nThese stories take place after the end of the summer vacation when the apparition of the bee had left and the apparition of the phoenix avoided any consequences… Now that Koyomi Araragi and the girls were entering their new school terms, they were once again about to encounter supernatural beings…but this time, they may not be so easy to deal with.\n<br><br>\nTsubasa Hanekawa, Mayoi Hachikuji, Nadeko Sengoku, Shinobu Oshino, and finally Hitagi Senjougahara. The girls’ loneliness, their confessions, and their departures… 5 new “stories” begin now.\n<br><br>\n(Source: Aniplex)<br>\n<br>\n<i>Notes:<i>\n<br>\n <i>Includes 3 recap episodes from the TV version (Ep. 6, 11, 16).</i>\n<br>\n<i>The recap episodes were not included in the Blu-Ray version of the anime.</i>",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/17074",
+      "startDate": {
+        "year": 2013,
+        "month": 7,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shaft"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20954,
+      "idMal": 28851,
+      "title": {
+        "romaji": "Koe no Katachi",
+        "english": "A Silent Voice",
+        "native": "聲の形"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20954-sYRfE5jQRtSB.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20954-sYRfE5jQRtSB.jpg"
+      },
+      "averageScore": 88,
+      "popularity": 738689,
+      "favourites": 58206,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2016,
+      "format": "MOVIE",
+      "description": "After transferring into a new school, a deaf girl, Shouko Nishimiya, is bullied by the popular Shouya Ishida. As Shouya continues to bully Shouko, the class turns its back on him. Shouko transfers and Shouya grows up as an outcast. Alone and depressed, the regretful Shouya finds Shouko to make amends.\n<br><br>\n(Source: Eleven Arts)",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/20954",
+      "startDate": {
+        "year": 2016,
+        "month": 9,
+        "day": 17
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "idMal": 21,
+      "title": {
+        "romaji": "ONE PIECE",
+        "english": "ONE PIECE",
+        "native": "ONE PIECE"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 775478,
+      "favourites": 111474,
+      "episodes": null,
+      "status": "RELEASING",
+      "season": "FALL",
+      "seasonYear": 1999,
+      "format": "TV",
+      "description": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.<br><br>\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.<br><br>\n<b>*This includes the following special episodes:</b><br>\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)<br>\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)<br>\n- Team Formation! Save Chopper (Episode 542)<br>\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)<br>\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/21",
+      "startDate": {
+        "year": 1999,
+        "month": 10,
+        "day": 20
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Toei Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 161645,
+      "idMal": 54492,
+      "title": {
+        "romaji": "Kusuriya no Hitorigoto",
+        "english": "The Apothecary Diaries",
+        "native": "薬屋のひとりごと"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161645-QLbzHXiYRgV2.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 350458,
+      "favourites": 28875,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she’s sold as a lowly servant to the emperor’s palace. But she wasn’t meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she’s making a name for herself solving medical mysteries!\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "siteUrl": "https://anilist.co/anime/161645",
+      "startDate": {
+        "year": 2023,
+        "month": 10,
+        "day": 22
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "OLM"
+          },
+          {
+            "name": "TOHO animation STUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "id": 182255,
+      "idMal": 59978,
+      "title": {
+        "romaji": "Sousou no Frieren 2nd Season",
+        "english": "Frieren: Beyond Journey’s End Season 2",
+        "native": "葬送のフリーレン 第2期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182255-butzrqd4I0aC.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182255-butzrqd4I0aC.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 240642,
+      "favourites": 9122,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "Following the First-Class Mage Exam, the trio—elven mage Frieren, warrior Stark, and first-class mage Fern—gains access to the dangerous Northern Plateau. As the party presses onward toward Aureole, formidable adversaries force Stark to confront his insecurities, solidifying his resolve and his role as the party's frontliner. Meanwhile, Fern continues to cherish the gifts she has been blessed with throughout her life, each a reminder of those she holds dear.<br><br>\n\nFrieren—still honoring her vow to understand humanity—revisits memories of her journey with the Hero's party and her fleeting encounter with a legendary figure. As she reflects on the passage of time, the elven mage quietly questions whether she has truly changed, yet in the small, almost subtle choices that she makes, there are signs that she might have become more human than she realizes.<br><br>\n\n(Source: MAL Rewrite)",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/182255",
+      "startDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 16
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 101338,
+      "idMal": 37510,
+      "title": {
+        "romaji": "Mob Psycho 100 II",
+        "english": "Mob Psycho 100 II",
+        "native": "モブサイコ100 II"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101338-rokVscjRYzdP.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101338-rokVscjRYzdP.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 459870,
+      "favourites": 24763,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2019,
+      "format": "TV",
+      "description": "Kageyama is an ordinary 8th grader who just wants to live a normal life. Although he can disappear in the crowd in a flash, he was actually the most powerful psychic. The lives of those around Mob and his numerous feelings that softly piles up for the eventual explosion. The mysterious group \"Claw\" stands before him once again. In the midst of his youthful days, where will his roaring heart take him!?\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/101338",
+      "startDate": {
+        "year": 2019,
+        "month": 1,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "bones"
+          }
+        ]
+      }
+    },
+    {
+      "id": 101348,
+      "idMal": 37521,
+      "title": {
+        "romaji": "VINLAND SAGA",
+        "english": "Vinland Saga",
+        "native": "ヴィンランド・サガ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101348-2fhDFPCuMNiz.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101348-2fhDFPCuMNiz.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 565267,
+      "favourites": 38563,
+      "episodes": 24,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2019,
+      "format": "TV",
+      "description": "Thorfinn is son to one of the Vikings' greatest warriors, but when his father is killed in battle by the mercenary leader Askeladd, he swears to have his revenge. Thorfinn joins Askeladd's band in order to challenge him to a duel, and ends up caught in the middle of a war for the crown of England.\n<br><br>\n(Source: Kodansha USA)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "siteUrl": "https://anilist.co/anime/101348",
+      "startDate": {
+        "year": 2019,
+        "month": 7,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "WIT STUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "id": 101925,
+      "idMal": 37491,
+      "title": {
+        "romaji": "Gintama.: Shirogane no Tamashii-hen - Kouhan-sen",
+        "english": "Gintama.: Silver Soul Arc - Second Half War",
+        "native": "銀魂. 銀ノ魂篇2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101925-gcA84dgcSj2w.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101925-gcA84dgcSj2w.png"
+      },
+      "averageScore": 87,
+      "popularity": 57355,
+      "favourites": 1198,
+      "episodes": 14,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2018,
+      "format": "TV",
+      "description": "Following the temporary retreat of the Altana Liberation Army from the Kabuki District, the state of the war has seemingly improved. However, as the Oniwaban, Shinsengumi, and residents of the district combat the army's remnants, Edo's greatest inventor Gengai Hiraga is abducted. Responsible for causing the enemy's withdrawal by rendering their weapons useless, Gengai's nanomachine virus is now at risk of being shut down.\n<br><br>\nMeanwhile, a laser capable of obliterating a planet is activated in Earth's orbit on the Liberation Army's mother ship. Another battle ensues when Shinsuke Takasugi and the rest of the Kiheitai arrive on the vessel to stop the weapon from firing. Forced to fight a war on two fronts, the Yorozuya and their allies must prevail on both sides to save Edo and the rest of the world.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/101925",
+      "startDate": {
+        "year": 2018,
+        "month": 7,
+        "day": 9
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 109731,
+      "idMal": 39894,
+      "title": {
+        "romaji": "Hibike! Euphonium 3",
+        "english": "Sound! Euphonium 3",
+        "native": "響け！ユーフォニアム３"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109731-EwHzbtywdcyG.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx109731-EwHzbtywdcyG.png"
+      },
+      "averageScore": 87,
+      "popularity": 37624,
+      "favourites": 2459,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2024,
+      "format": "TV",
+      "description": "Kumiko's third year finally begins! With the concert band at Kitauji High School over 90 members, Kumiko is now the president and does her best with her final high school club activities to try to win her long-desired gold at nationals.\n<br><br>\n(Source: Crunchyroll, edited)",
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/109731",
+      "startDate": {
+        "year": 2024,
+        "month": 4,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15335,
+      "idMal": 15335,
+      "title": {
+        "romaji": "Gintama: Kanketsu-hen - Yorozuya yo Eien Nare",
+        "english": "Gintama: The Final Chapter - Be Forever Yorozuya",
+        "native": "劇場版 銀魂 完結篇 万事屋よ永遠なれ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15335-QjijwChGTBs0.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15335-QjijwChGTBs0.png"
+      },
+      "averageScore": 87,
+      "popularity": 56642,
+      "favourites": 1249,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2013,
+      "format": "MOVIE",
+      "description": "When Gintoki apprehends a movie pirate at a premiere, he checks the camera's footage and finds himself transported to a bleak, post-apocalyptic version of Edo, where a mysterious epidemic called the \"White Plague\" has ravished the world's population. It turns out that the movie pirate wasn't a pirate after all—it was an android time machine, and Gintoki has been hurtled five years into the future! Shinpachi and Kagura, his Yorozuya cohorts, have had a falling out and are now battle-hardened solo vigilantes and he himself has been missing for years, disappearing without a trace after scribbling a strange message in his journal.\n\nSetting out in the disguise given to him by the android time machine, Gintoki haphazardly reunites the Yorozuya team to investigate the White Plague, and soon discovers that the key to saving the future lies in the darkness of his own past. Determined to confront a powerful foe, he makes an important discovery—with a ragtag band of friends and allies at his side, he doesn't have to fight alone.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/15335",
+      "startDate": {
+        "year": 2013,
+        "month": 7,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Sunrise"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2904,
+      "idMal": 2904,
+      "title": {
+        "romaji": "Code Geass: Hangyaku no Lelouch R2",
+        "english": "Code Geass: Lelouch of the Rebellion R2",
+        "native": "コードギアス 反逆のルルーシュ R2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2904-Fet9Q33suC7G.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2904-Fet9Q33suC7G.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 373473,
+      "favourites": 22665,
+      "episodes": 25,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2008,
+      "format": "TV",
+      "description": "A year has passed since \"The Black Rebellion\" and the remaining Black Knights have vanished into the shadows, their leader and figurehead, Zero, executed by the Britannian Empire. Area 11 is once more squirming under the Emperor's oppressive heel as the Britannian armies concentrate their attacks on the European front. But for the Britannians living in Area 11, life is back to normal. On one such normal day, a Britannian student, skipping his classes in the Ashford Academy, sneaks out to gamble on his chess play. But unknown to this young man, several forces are eying him from the shadows, for soon, he will experience a shocking encounter with his own obscured past, and the masked rebel mastermind Zero will return.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/2904",
+      "startDate": {
+        "year": 2008,
+        "month": 4,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Sunrise"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21400,
+      "idMal": 31758,
+      "title": {
+        "romaji": "Kizumonogatari III: Reiketsu-hen",
+        "english": "Kizumonogatari Part 3: Reiketsu",
+        "native": "傷物語〈Ⅲ冷血篇〉"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21400-38ykNo3j4xXo.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21400-38ykNo3j4xXo.png"
+      },
+      "averageScore": 87,
+      "popularity": 150963,
+      "favourites": 7374,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2017,
+      "format": "MOVIE",
+      "description": "First season of the Monogatari Series, part 4/6. Contains the arc Koyomi Vamp from the Kizumonogatari light novel.\n<br><br>\nWith help from Meme Oshino, the apparition specialist, Koyomi defeats the three powerful vampire hunters: Dramaturgy, Episode and Guillotinecutter. Koyomi takes back all the limbs of Kiss-Shot Acerola-Orion Heart-Under-Blade in order to become a human again. But, when he returns to Kiss-Shot, she reveals to him the cold truth of what it means to be a vampire—a creature of the night. Unable to take back what he has done, Koyomi feels nothing but regret and can only deny his dreadful fate. While Koyomi is struggling to face reality, his “friend” Tsubasa Hanekawa comes to him with a certain plan…\n<br><br>\n(Source: Aniplex)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Ecchi",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/21400",
+      "startDate": {
+        "year": 2017,
+        "month": 1,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shaft"
+          }
+        ]
+      }
+    },
+    {
+      "id": 182896,
+      "idMal": 60098,
+      "title": {
+        "romaji": "Boku no Hero Academia FINAL SEASON",
+        "english": "My Hero Academia FINAL SEASON",
+        "native": "僕のヒーローアカデミア FINAL SEASON"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182896-mvxTVHGdDB4q.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182896-mvxTVHGdDB4q.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 143291,
+      "favourites": 5441,
+      "episodes": 11,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2025,
+      "format": "TV",
+      "description": "Deku and the heroes are plunged into a final battle against villains across Japan. Deku, by fully unleashing One For All Quirks, faces off against Shigaraki. A young and refreshed All For One faces Armored All Might, Quirkless in his powered armor suit. Will Deku be able to bring the story of how they all became the greatest heroes to its finale? Or will everything be destroyed?!<br><br>\n\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "siteUrl": "https://anilist.co/anime/182896",
+      "startDate": {
+        "year": 2025,
+        "month": 10,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "bones film"
+          }
+        ]
+      }
+    },
+    {
+      "id": 190327,
+      "idMal": 61469,
+      "title": {
+        "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 1st STAGE",
+        "english": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+        "native": "ジョジョの奇妙な冒険 スティール・ボール・ラン 1st STAGE"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190327-riJNCFL7w9y4.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx190327-riJNCFL7w9y4.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 88803,
+      "favourites": 3779,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "ONA",
+      "description": "It’s 1890, in America, the Steel Ball Run — the first horse racing championship across the North American continent — was about to begin. Johnny Joestar, once being hailed as a genius jockey, is now paralysed and lost in despair. He finds hope in the mysterious phenomena caused by Gyro Zeppeli, an outlaw aiming to win the race, and determines to participate in the 4,000 miles of grueling adventure.<br><br>\n\n(Source: STEEL BALL RUN: JoJo no Kimyou na Bouken Site)<br><br>",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Sports",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/190327",
+      "startDate": {
+        "year": 2026,
+        "month": 3,
+        "day": 19
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "david production"
+          }
+        ]
+      }
+    },
+    {
+      "id": 140439,
+      "idMal": 50172,
+      "title": {
+        "romaji": "Mob Psycho 100 III",
+        "english": "Mob Psycho 100 III",
+        "native": "モブサイコ100 Ⅲ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx140439-bPKmhe1wNxc9.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140439-bPKmhe1wNxc9.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 273571,
+      "favourites": 12337,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "The appearance of a divine tree and new religion turns Mob and Reigen's city upside down!\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/140439",
+      "startDate": {
+        "year": 2022,
+        "month": 10,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "bones"
+          }
+        ]
+      }
+    },
+    {
+      "id": 146984,
+      "idMal": 51535,
+      "title": {
+        "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen",
+        "english": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+        "native": "進撃の巨人 The Final Season完結編 前編"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146984-GXrLeT6vQqyP.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx146984-GXrLeT6vQqyP.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 260786,
+      "favourites": 7272,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2023,
+      "format": "SPECIAL",
+      "description": "The fate of the world hangs in the balance as Eren unleashes the ultimate power of the Titans. With a burning determination to eliminate all who threaten Eldia, he leads an unstoppable army of Colossal Titans towards Marley. Now a motley crew of his former comrades and enemies scramble to halt his deadly mission, the only question is, can they stop him?<br>\n<br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological"
+      ],
+      "siteUrl": "https://anilist.co/anime/146984",
+      "startDate": {
+        "year": 2023,
+        "month": 3,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 162314,
+      "idMal": null,
+      "title": {
+        "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen",
+        "english": "Attack on Titan Final Season THE FINAL CHAPTERS Special 2",
+        "native": "進撃の巨人 The Final Season完結編 後編"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162314-qIWdAAFtvY8J.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx162314-qIWdAAFtvY8J.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 174403,
+      "favourites": 7942,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2023,
+      "format": "SPECIAL",
+      "description": "Eren, as the Founding Titan, advances on Fort Salta with countless other Titans. Appearing before the refugees, who stand on the brink of despair, are Mikasa, Armin, Jean, Conny, Reiner, Pieck, and Levi, who narrowly escaped from the rumbling. The battle between former comrades and childhood friends with Eren concludes here.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Romance"
+      ],
+      "siteUrl": "https://anilist.co/anime/162314",
+      "startDate": {
+        "year": 2023,
+        "month": 11,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21698,
+      "idMal": 32935,
+      "title": {
+        "romaji": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+        "english": "HAIKYU!! 3rd Season",
+        "native": "ハイキュー!! 烏野高校 VS 白鳥沢学園高校"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21698-RL71mr1YU5Io.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21698-RL71mr1YU5Io.png"
+      },
+      "averageScore": 87,
+      "popularity": 369912,
+      "favourites": 13133,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2016,
+      "format": "TV",
+      "description": "After the victory against Aoba Jousai High, Karasuno High School, once called “a fallen powerhouse, a crow that can’t fly,” has finally reached the climax of the heated Spring tournament. Now, to advance to nationals, the Karasuno team has to defeat the powerhouse Shiratorizawa Academy. Karasuno’s greatest hurdle is their adversary’s ace, Wakatoshi Ushijima, the number one player in the Miyagi Prefecture, and one of the country’s top three aces.\n<br><br>\nOnly the strongest team will make it to the national tournament. Since this match is the third-year players’ last chance to qualify for nationals, Karasuno has to use everything they learned during the training camp and prior matches to attain victory. Filled with restlessness and excitement, both teams are determined to come out on top in the third season of Haikyuu!!.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/21698",
+      "startDate": {
+        "year": 2016,
+        "month": 10,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Production I.G"
+          }
+        ]
+      }
+    },
+    {
+      "id": 113024,
+      "idMal": 40664,
+      "title": {
+        "romaji": "Shoujo☆Kageki Revue Starlight Movie",
+        "english": "Revue Starlight: The Movie",
+        "native": "劇場版 少女☆歌劇 レヴュースタァライト"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113024-OdzOh0OKFPTN.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113024-OdzOh0OKFPTN.png"
+      },
+      "averageScore": 87,
+      "popularity": 21814,
+      "favourites": 2509,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2021,
+      "format": "MOVIE",
+      "description": "The stage emulates life and compresses it, setting free skills learned over lifetimes in brief but dazzling displays for the amusement and judgment of others. For the performers, it is the ultimate risk, and some will rise while others must fall. Nowhere is this truer than at the Seisho Music Academy, where music, dance and real weapons all come into play in the creation of the next great Star. Karen and Hikari’s destinies have been linked since a childhood promise, but their journeys here have taken very different paths. Now, after Hikari leaves, Karen must discover who she is without her opposite, while Hikari must rediscover her own course.<br>\n<br>\n(Source: Sentai Filmworks)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Music",
+        "Psychological"
+      ],
+      "siteUrl": "https://anilist.co/anime/113024",
+      "startDate": {
+        "year": 2021,
+        "month": 6,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kinema Citrus"
+          }
+        ]
+      }
+    },
+    {
+      "id": 177385,
+      "idMal": 58788,
+      "title": {
+        "romaji": "Ikoku Nikki",
+        "english": "Journal with Witch",
+        "native": "違国日記"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177385-TBpvkGdF28R7.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177385-TBpvkGdF28R7.png"
+      },
+      "averageScore": 87,
+      "popularity": 54796,
+      "favourites": 3387,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "Reclusive novelist Makio Koudai has always preferred the company of books—but when her sister and brother-in-law pass away, Makio unexpectedly becomes the guardian of her 15-year-old niece, Asa Takumi. As they navigate grief, clashing personalities, and the challenges of living together, the two slowly open their hearts to each other, discovering warmth, understanding, and the meaning of family.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/177385",
+      "startDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shuka"
+          }
+        ]
+      }
+    },
+    {
+      "id": 103047,
+      "idMal": 37987,
+      "title": {
+        "romaji": "Violet Evergarden Movie",
+        "english": "Violet Evergarden: the Movie",
+        "native": "劇場版 ヴァイオレット・エヴァーガーデン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx103047-odblDHHEdehK.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx103047-odblDHHEdehK.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 206563,
+      "favourites": 8294,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2020,
+      "format": "MOVIE",
+      "description": "While writing other people’s emotions, she may have neglected her own. Violet Evergarden, the child soldier turned Auto Memory Doll, writes letters that evoke the words her clients can’t. But when a terminally ill boy requests her services for his family, her own feelings about love and loss resurface. Now she must confront her past and the death of the Major.<br>\n<br>\n(Source: Funimation)",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/103047",
+      "startDate": {
+        "year": 2020,
+        "month": 9,
+        "day": 18
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 141953,
+      "idMal": 60568,
+      "title": {
+        "romaji": "Jiyi Guanli Ju (2026)",
+        "english": "False Memory (2026)",
+        "native": "记忆管理局 (2026)"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141953-S3RozQSOxzrw.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx141953-S3RozQSOxzrw.png"
+      },
+      "averageScore": 87,
+      "popularity": 22474,
+      "favourites": 1095,
+      "episodes": 7,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2026,
+      "format": "ONA",
+      "description": "In his desperate quest to return to the past, Guan Chao scours the world for \"Pyrolite\" — the energy source capable of powering the Time Gun. But his search takes an unexpected turn when he accidentally falls into the Memory Bureau.\nTo find his way back to reality, Guan Chao must join forces with memory administrators Fangtang, Bai Zhong, and others, clearing BUG beings layer by layer through the strata of memory. Yet as battle after battle draws to a close, what awaits him is far more than corrupted data… The deepest truth buried within memory itself is beginning to stir.<br>\n<br>\n(Source: Bilibili TV)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/141953",
+      "startDate": {
+        "year": 2026,
+        "month": 8,
+        "day": 2
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Tumble"
+          },
+          {
+            "name": "Flint Sugar"
+          }
+        ]
+      }
+    },
+    {
+      "id": 110277,
+      "idMal": 40028,
+      "title": {
+        "romaji": "Shingeki no Kyojin: The Final Season",
+        "english": "Attack on Titan Final Season",
+        "native": "進撃の巨人 The Final Season"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 661301,
+      "favourites": 26703,
+      "episodes": 16,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2021,
+      "format": "TV",
+      "description": "It’s been four years since the Scout Regiment reached the shoreline, and the world looks different now. Things are heating up as the fate of the Scout Regiment—and the people of Paradis—are determined at last. However, Eren is missing. Will he reappear before age-old tensions between Marleyans and Eldians result in the war of all wars?<br>\n<br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "siteUrl": "https://anilist.co/anime/110277",
+      "startDate": {
+        "year": 2020,
+        "month": 12,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 131586,
+      "idMal": 48569,
+      "title": {
+        "romaji": "86: Eighty Six Part 2",
+        "english": "86 EIGHTY-SIX Part 2",
+        "native": "86－エイティシックス－ 第2クール"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131586-JhC0wcBi09EZ.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx131586-JhC0wcBi09EZ.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 205128,
+      "favourites": 14103,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2021,
+      "format": "TV",
+      "description": "Having bid Lena farewell, Shin and the surviving members of the Spearhead squadron continue into the heart of Legion territory. There, they endure countless hardships until they're rescued by the Federal Republic of Giad, a reformed nation that offers them a second chance at a peaceful life. But it isn't long before a sense of duty calls the Eighty-Six back to the battlefield. Choosing to enlist in the military, they willingly walk back through the gates of hell, this time joined by a peculiar new ally-Frederica Rosenfort: a haughty young girl with a rare ability and wisdom far beyond her years.<br>\n<br>\n(Source: Yen Press)<br>\n<br>\n<i>Note: The last two episodes were originally set to air in the first two weeks of January 2022, but were postponed to the second and third week of March due to production issues.</i>",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/131586",
+      "startDate": {
+        "year": 2021,
+        "month": 10,
+        "day": 3
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "A-1 Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 151384,
+      "idMal": 52198,
+      "title": {
+        "romaji": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+        "english": "Kaguya-sama: Love is War -The First Kiss That Never Ends-",
+        "native": "かぐや様は告らせたい -ファーストキッスは終わらない-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151384-gv0q8wOE6D58.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151384-gv0q8wOE6D58.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 153686,
+      "favourites": 4658,
+      "episodes": 4,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "Shuchiin Academy’s student council room: the place where Student Council Vice President Kaguya Shinomiya and President Miyuki Shirogane met. After a long battle in love, these two geniuses communicated their feelings and, at the Hoshin Festival, had their very first kiss. However, there was no clear confession of love. The relationship between these two, who assumed they would be a couple, remains ambiguous. Now, overly conscious of their feelings, they must face the biggest challenge yet: Christmas. It’s Shirogane who wants it to be perfect versus Kaguya who pursues the imperfect situation. This is the very “normal” love story of two geniuses and the first kiss that never ends.\n<br><br>\n(Source: Aniplex of America)\n<br><br>\n<em>Note: The anime first premiered in theaters across Japan on December 17, 2022. It was later split into 2 parts on TV, and 4 episodes on streaming, and Blu-Ray/DVD.</em>",
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/151384",
+      "startDate": {
+        "year": 2023,
+        "month": 4,
+        "day": 1
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "A-1 Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 263,
+      "idMal": 263,
+      "title": {
+        "romaji": "Hajime no Ippo: THE FIGHTING!",
+        "english": "Hajime no Ippo: The Fighting!",
+        "native": "はじめの一歩 THE FIGHTING!"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx263-ivVyn9xAgwSZ.png"
+      },
+      "averageScore": 87,
+      "popularity": 150218,
+      "favourites": 9335,
+      "episodes": 75,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2000,
+      "format": "TV",
+      "description": "Makunouchi Ippo has been bullied his entire life. Constantly running errands and being beaten up by his classmates, Ippo has always dreamed of changing himself, but never has the passion to act upon it. One day, in the midst of yet another bullying, Ippo is saved by Takamura Mamoru, who happens to be a boxer. Ippo faints from his injuries and is brought to the Kamogawa boxing gym to recover. As he regains consciousness, he is awed and amazed at his new surroundings in the gym, though lacks confidence to attempt anything. Takamura places a photo of Ippo's classmate on a punching bag and forces him to punch it. It is only then that Ippo feels something stir inside him and eventually asks Takamura to train him in boxing. Thinking that Ippo does not have what it takes, Takamura gives him a task deemed impossible and gives him a one week time limit. With a sudden desire to get stronger, for himself and his hard working mother, Ippo trains relentlessly to accomplish the task within the time limit. Thus Ippo's journey to the top of the boxing world begins.<br><br>",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/263",
+      "startDate": {
+        "year": 2000,
+        "month": 10,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 128207,
+      "idMal": 45649,
+      "title": {
+        "romaji": "THE FIRST SLAM DUNK",
+        "english": "THE FIRST SLAM DUNK",
+        "native": "THE FIRST SLAM DUNK"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128207-SWpfVJMRfQ9X.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128207-SWpfVJMRfQ9X.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 33691,
+      "favourites": 1733,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2022,
+      "format": "MOVIE",
+      "description": "Shohoku's “speedster” and point guard, Ryota Miyagi, always plays with brains and lightning speed, running circles around his opponents while feigning composure. Born and raised in Okinawa, Ryota had a brother who was three years older. Following in the footsteps of his older brother, who was a famous local player from a young age, Ryota also became addicted to basketball.\n<br><br>\nIn his second year of high school, Ryota plays with the Shohoku High School basketball team along with Sakuragi, Rukawa, Akagi, and Mitsui as they take the stage at the Inter-High School National Championship. And now, they are on the brink of challenging the reigning champions, Sannoh Kogyo High School.<br><br>\n\n(Source: GKIDS)",
+      "genres": [
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/128207",
+      "startDate": {
+        "year": 2022,
+        "month": 12,
+        "day": 3
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Toei Animation"
+          },
+          {
+            "name": "Dandelion Animation Studio"
+          }
+        ]
+      }
+    },
+    {
+      "id": 130003,
+      "idMal": 47917,
+      "title": {
+        "romaji": "Bocchi the Rock!",
+        "english": "BOCCHI THE ROCK!",
+        "native": "ぼっち・ざ・ろっく！"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx130003-HTDmeL4RGeJ4.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130003-HTDmeL4RGeJ4.png"
+      },
+      "averageScore": 87,
+      "popularity": 276638,
+      "favourites": 30006,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "Hitori Gotou, “Bocchi-chan,” is a girl who’s so introverted and shy around people that she’d always start her conversations with “Ah...”<br>\n<br>\nDuring her middle school years, she started playing the guitar, wanting to join a band because she thought it could be an opportunity for even someone shy like her to also shine. But because she had no friends, she ended up practicing guitar for six hours every day all by herself. After becoming a skilled guitar player, she uploaded videos of herself playing the guitar to the internet under the name “Guitar Hero” and fantasized about performing at her school’s cultural festival concert. But not only could she not find any bandmates, before she knew it, she was in high school and still wasn’t able to make a single friend!<br>\n<br>\nShe was really close to becoming a shut-in, but one day, Nijika Ijichi, the drummer in Kessoku Band, reached out to her. And because of that, her everyday life started to change little by little...<br>\n<br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/130003",
+      "startDate": {
+        "year": 2022,
+        "month": 10,
+        "day": 9
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "CloverWorks"
+          }
+        ]
+      }
+    },
+    {
+      "id": 131681,
+      "idMal": 48583,
+      "title": {
+        "romaji": "Shingeki no Kyojin: The Final Season Part 2",
+        "english": "Attack on Titan Final Season Part 2",
+        "native": "進撃の巨人 The Final Season Part 2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131681-5ooUqvqNtee1.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx131681-5ooUqvqNtee1.jpg"
+      },
+      "averageScore": 87,
+      "popularity": 456385,
+      "favourites": 15969,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "The war for Paradis zeroes in on Shiganshina just as Jaegerists have seized control. After taking a huge blow from a surprise attack led by Eren, Marley swiftly acts to return the favor. With Zeke’s true plan revealed and a military forced under new rule, this battle might be fought on two fronts. Does Eren intend on fulfilling his half-brother’s wishes or does he have a plan of his own?<br>\n<br>\n(Source: Funimation)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological"
+      ],
+      "siteUrl": "https://anilist.co/anime/131681",
+      "startDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 10
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 172420,
+      "idMal": 57647,
+      "title": {
+        "romaji": "Uma Musume: Pretty Derby - Shin Jidai no Tobira",
+        "english": "Umamusume: Pretty Derby - Beginning of a New Era",
+        "native": "ウマ娘 プリティーダービー 新時代の扉"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172420-4LjhmwpNMHti.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172420-4LjhmwpNMHti.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 34853,
+      "favourites": 2771,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2024,
+      "format": "MOVIE",
+      "description": "<b>REACH OUT AND GRASP GREATNESS.</b><br><br>\nJungle Pocket, known to her close friends as \"Pokke,\" is a free-spirited Umamusume who has proven her dominance in the freestyle racing scene. Overwhelmed by Fuji Kiseki's majestic performance at a graded Twinkle Series race, she resolves to take on the Twinkle Series herself.\n<br><br>\nShortly after joining the Umamusume training school Tracen Academy, Pokke comes under the wing of Tanabe, a veteran trainer who fostered Fuji Kiseki's talent. Together, they aspire to dominate the Triple Crown series, a set of three races that can only be attempted once in a lifetime. Awaiting them are formidable rivals of Pokke's generation, whose talents surpass even her own.\n<br><br>\nThere's Dantsu Flame, whose diligence and determination to win are second to none; Manhattan Cafe, who chases the shadowy silhouette of a \"friend\" that only she can see; and Agnes Tachyon, a veritable mad scientist seeking to push the very boundaries of what is possible for Umamusume.\n<br><br>\nThese four runners take to the track with their very pride, spirit, and souls on the line. Past the finish of their epic clash is a door waiting to be opened—one that leads to the beginning of a new era.\n<br><br>\n<i>\"It doesn't matter who stands in my way! I'm gonna be the greatest!\"</i><br><br>\n(Source: Umamusume: Pretty Derby - Beginning of a New Era Site)",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Slice of Life",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/172420",
+      "startDate": {
+        "year": 2024,
+        "month": 5,
+        "day": 24
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "CygamesPictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 113108,
+      "idMal": 40682,
+      "title": {
+        "romaji": "Kingdom 3rd Season",
+        "english": "Kingdom Season 3",
+        "native": "キングダム 第3シリーズ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113108-ArjAmFLubVyu.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113108-ArjAmFLubVyu.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 27842,
+      "favourites": 1086,
+      "episodes": 26,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2020,
+      "format": "TV",
+      "description": "Following the successful Sanyou campaign, the Qin army, including 1,000-Man Commander Xin, inches ever closer to fulfilling King Ying Zheng's dream of unifying China. With a major geographical foothold in the state of Wei now under its control, Qin sets its sights eastward toward the remaining warring states.\n<br><br>\nMeanwhile Li Mu—an unparalleled strategist and the newly appointed prime minister of the state of Zhao—has taken advantage of Zhao's temporary truce with Qin to negotiate with the other states without interruption. Seemingly without warning, Ying Zheng receives news that armies from the states of Chu, Zhao, Wei, Han, Yan, and Qi have crossed into Qin territory. Realizing too late the purpose behind Li Mu's truce with Qin, Zheng quickly gathers his advisors to devise a plan to address the six-state coalition army on their doorstep. For the first time in history, the state of Qin faces complete destruction and must use every resource and strategy at their disposal to prevent themselves from being wiped off the map.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action"
+      ],
+      "siteUrl": "https://anilist.co/anime/113108",
+      "startDate": {
+        "year": 2020,
+        "month": 4,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Signpost"
+          },
+          {
+            "name": "Studio Pierrot"
+          }
+        ]
+      }
+    },
+    {
+      "id": 199448,
+      "idMal": 62276,
+      "title": {
+        "romaji": "Guimi Zhi Zhu Specials",
+        "english": "Lord of Mysteries Specials",
+        "native": "诡秘之主 特别篇"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199448-BuqzEdkuPSEm.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199448-BuqzEdkuPSEm.png"
+      },
+      "averageScore": 86,
+      "popularity": 15123,
+      "favourites": 383,
+      "episodes": 3,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2026,
+      "format": "ONA",
+      "description": "Special episodes of Lord of Mysteries, taking place in season 1. Covering important scenes skipped after the end credits in Episode 10, as included:<br><br>\n\n<b>City of Silver (Episode 1)</b>: Above the undying gray fog, Klein Moretti, the enigmatic The Fool, presided over the Tarot Club when a new, distant prayer echoed through the mists. Reaching across the veil, he summoned Derrick Berg from the City of Silver—a cursed bastion trapped within the Forsaken Land of God. Through Derrick’s haunting tales, the grim history of this sunless city was unveiled. Seeking salvation for his people, Derrick pledged his soul to The Fool’s grace. From the twenty-two Major Arcana, he chose his mantle: \"The Sun.\"\n<br><br>\n<b>The Marked Hunt (Episodes 2 and 3)</b>: The gathering then turned to matters of blood and ambition. \"The Hanged Man,\" Alger Wilson, proposed a high-stakes exchange. He sought the head of Qilangos, one of the infamous seven Pirate Admirals, and tasked \"Justice,\" Audrey Hall, with leveraging her noble influence in Backlund to hunt the wind-blessed killer.\n<br><br>\nIn the foggy streets of the Loen capital, Audrey’s quest led her to the Beyonder duo, Fors Wall and Xio Derecha. As the web tightened around the Admiral, Klein sought the intervention of his mentor, the mysterious Mr. Azik. By weaving together the threads of divinity, ancient power, and mortal cunning, The Fool ensured the Tarot Club’s first great triumph: the fall of Qilangos.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/199448",
+      "startDate": {
+        "year": 2026,
+        "month": 6,
+        "day": 20
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "B.CMAY PICTURES"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20751,
+      "idMal": 24701,
+      "title": {
+        "romaji": "Mushishi Zoku Shou 2",
+        "english": "MUSHI-SHI The Next Passage 2",
+        "native": "蟲師 続章 2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20751-O3XJ9u30y7Qj.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20751-O3XJ9u30y7Qj.png"
+      },
+      "averageScore": 86,
+      "popularity": 59798,
+      "favourites": 1089,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2014,
+      "format": "TV",
+      "description": "Ghostly, primordial beings known as Mushi continue to cause mysterious changes in the lives of humans. The travelling Mushishi, Ginko, persists in trying to set right the strange and unsettling situations he encounters. Time loops, living shadows, and telepathy are among the overt effects of interference from Mushi, but more subtle symptoms that take years to be noticed also rouse Ginko's concern as he passes from village to village.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/20751",
+      "startDate": {
+        "year": 2014,
+        "month": 10,
+        "day": 19
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Artland"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21733,
+      "idMal": 33095,
+      "title": {
+        "romaji": "Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen",
+        "english": "Descending Stories: Showa Genroku Rakugo Shinju",
+        "native": "昭和元禄落語心中～助六再び篇～"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx21733-SUV6bCTsU51u.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx21733-SUV6bCTsU51u.png"
+      },
+      "averageScore": 86,
+      "popularity": 54622,
+      "favourites": 2353,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2017,
+      "format": "TV",
+      "description": "Unable to forget a performance of \"Shinigami\" performed by the rakugo master Yakumo in the prison where he was being held, Yotaro's first act upon his release was go right to the theater, where he begged, pleaded, and was finally accepted as Yakumo's live-in apprentice. After years of refining his art, Yotaro was promoted to the rank of Shinuchi and inherited the title of 3rd Generation Sukeroku. For the sake of his master Yakumo, Konatsu, and to change the image of Sukeroku inside them both, what kind of rakugo will Yotaro discover?<br><br>\n \nThis celebrated human drama, based on a story by Haruko Kumota, offers an honest and sympathetic look into the lives and livelihoods of rakugo storytellers in the Showa era.<br><br>\n\n(Source: Crunchyroll)",
+      "genres": [
+        "Drama"
+      ],
+      "siteUrl": "https://anilist.co/anime/21733",
+      "startDate": {
+        "year": 2017,
+        "month": 1,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio DEEN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 100784,
+      "idMal": 36838,
+      "title": {
+        "romaji": "Gintama.: Shirogane no Tamashii-hen",
+        "english": "Gintama.: Silver Soul Arc",
+        "native": "銀魂. 銀ノ魂篇"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100784-7fWdiduBFr95.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100784-7fWdiduBFr95.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 61682,
+      "favourites": 1208,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2018,
+      "format": "TV",
+      "description": "Utsuro's ultimate plan is revealed: spark a universal war that will ultimately lead to the destruction of Earth, allowing him to finally die but taking the universe down with him. Gintoki and others must team up with old allies and former enemies to not only defeat him but also the victims of the immortal's plans, a gathering army of vengeful Amanto who may no longer listen to reason.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/100784",
+      "startDate": {
+        "year": 2018,
+        "month": 1,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Bandai Namco Pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 169755,
+      "idMal": 56784,
+      "title": {
+        "romaji": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
+        "english": "BLEACH: Thousand-Year Blood War - The Conflict",
+        "native": "BLEACH 千年血戦篇-相剋譚-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169755-Rqb7MjnzdTc6.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169755-Rqb7MjnzdTc6.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 126747,
+      "favourites": 4603,
+      "episodes": 14,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2024,
+      "format": "TV",
+      "description": "After an awe-inspiring battle with Ichibei Hyousube—leader of the Soul Society's Royal Guard—the powerful Yhwach moves into the final stage of his master plan. He aims to slay the Soul King, the being whose very existence maintains the status quo of three worlds: Hueco Mundo, the Soul Society, and the realm of humans that Ichigo Kurosaki and his closest friends hail from. Conquering his own bout with the remainder of the Royal Guard, Uryuu Ishida joins Yhwach in his efforts to create a new world in his image.\n<br><br>\nWith a flood of resolution and newfound power, Ichigo rushes to stop Yhwach from accomplishing his ultimate goal and save the countless lives within the three existing realms. But Ichigo has a complicated lineage, one that leaves him susceptible to Yhwach's sinister influence.\n<br><br>\nMeanwhile, in a final desperate gambit, Jirou Sakuranosuke Shunsui Kyouraku, the newly promoted head captain of the Soul Society's combat corps, enlists the help of an old enemy whose immense power may turn the tide of battle.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/169755",
+      "startDate": {
+        "year": 2024,
+        "month": 10,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "PIERROT FILMS"
+          }
+        ]
+      }
+    },
+    {
+      "id": 178788,
+      "idMal": 59192,
+      "title": {
+        "romaji": "Kimetsu no Yaiba: Mugenjou-hen Movie 1 - Akaza Sairai",
+        "english": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "native": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178788-zm3gtpB9TpRt.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178788-zm3gtpB9TpRt.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 212313,
+      "favourites": 6619,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2025,
+      "format": "MOVIE",
+      "description": "Tanjiro Kamado – a boy who joined an organization dedicated to hunting down demons called the Demon Slayer Corps after his younger sister Nezuko was turned into a demon.\n<br><br>\nWhile growing stronger and deepening his friendships and bonds with fellow corps members, Tanjiro has battled many demons with his comrades – Zenitsu Agatsuma and Inosuke Hashibira. Along the way, his journey has led him to fight alongside the Demon Slayer Corps’ highest-ranking swordsmen, the Hashira, including Flame Hashira Kyojuro Rengoku aboard the Mugen Train, Sound Hashira Tengen Uzui within the Entertainment District, as well as Mist Hashira Muichiro Tokito and Love Hashira Mitsuri Kanroji at the Swordsmith Village.\n<br><br>\nAs the Demon Slayer Corps members and Hashira engaged in a group strength training program, the Hashira Training, in preparation for the forthcoming battle against the demons, Muzan Kibutsuji appears at the Ubuyashiki Mansion. With the head of the Demon Corps in danger, Tanjiro and the Hashira rush to the headquarters but are plunged into a deep descent to a mysterious space by the hands of Muzan Kibutsuji.\n<br><br>\nThe destination of where Tanjiro and Demon Slayer Corps have fallen is the demons’ stronghold – the Infinity Castle. And so, the battleground is set as the final battle between the Demon Slayer Corps and the demons ignites.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/178788",
+      "startDate": {
+        "year": 2025,
+        "month": 7,
+        "day": 18
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "ufotable"
+          }
+        ]
+      }
+    },
+    {
+      "id": 185407,
+      "idMal": 60489,
+      "title": {
+        "romaji": "Takopii no Genzai",
+        "english": "Takopi's Original Sin",
+        "native": "タコピーの原罪"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185407-7uzY4fA3hokP.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185407-7uzY4fA3hokP.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 152099,
+      "favourites": 8653,
+      "episodes": 6,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2025,
+      "format": "ONA",
+      "description": "A Happy alien, Takopi, lands on Earth with one mission: to spread happiness! When he meets Shizuka, a lonely fourth grader, he vows to bring back her smile using his magical Happy Gadgets. But as he uncovers the pain in her life, Takopi learns that true happiness may require more than gadgets.\n<br><br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/185407",
+      "startDate": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "ENISHIYA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 145064,
+      "idMal": 51009,
+      "title": {
+        "romaji": "Jujutsu Kaisen 2nd Season",
+        "english": "JUJUTSU KAISEN Season 2",
+        "native": "呪術廻戦 第2期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx145064-hSNRJM03pvv1.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 512478,
+      "favourites": 23126,
+      "episodes": 23,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "The past comes to light when second-year students Satoru Gojou and Suguru Getou are tasked with escorting young Riko Amanai to Master Tengen. But when a non-sorcerer user tries to kill them, their mission to protect the Star Plasma Vessel threatens to turn them into bitter enemies and cement their destinies—one as the world’s strongest sorcerer, and the other its most twisted curse user!<br>\n<br>\n(Source: Crunchyroll)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/145064",
+      "startDate": {
+        "year": 2023,
+        "month": 7,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 153658,
+      "idMal": 52742,
+      "title": {
+        "romaji": "Haikyuu!!: Gomi Suteba no Kessen",
+        "english": "HAIKYU!! The Dumpster Battle",
+        "native": "ハイキュー!! ゴミ捨て場の決戦"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153658-KVnjW77cQw3y.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153658-KVnjW77cQw3y.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 102662,
+      "favourites": 3017,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2024,
+      "format": "MOVIE",
+      "description": "The Spring Nationals tournament continues on, with Karasuno High matched against rivals Nekoma High, the fated battle between cats versus crows, also known as the highly anticipated “Dumpster Battle”. This match is the long awaited ultimate showdown between two opposing underdog teams.<br><br>\n(Source: Crunchyroll, edited)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/153658",
+      "startDate": {
+        "year": 2024,
+        "month": 2,
+        "day": 16
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Production I.G"
+          }
+        ]
+      }
+    },
+    {
+      "id": 166475,
+      "idMal": 61952,
+      "title": {
+        "romaji": "Luo Xiaohei Zhan Ji 2",
+        "english": "The Legend of Hei 2",
+        "native": "罗小黑战记 2"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166475-wkJyPnAqIA9G.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166475-wkJyPnAqIA9G.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 8199,
+      "favourites": 327,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2025,
+      "format": "MOVIE",
+      "description": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms – and the bond they’ve sworn to protect.\n<br><br>\n(Source: GKIDS)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/166475",
+      "startDate": {
+        "year": 2025,
+        "month": 7,
+        "day": 18
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "HMCH"
+          }
+        ]
+      }
+    },
+    {
+      "id": 136484,
+      "idMal": 49413,
+      "title": {
+        "romaji": "Shiguang Dailiren II",
+        "english": "Link Click Season 2",
+        "native": "时光代理人 第二季"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136484-QiHcF64PVWQi.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136484-QiHcF64PVWQi.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 73094,
+      "favourites": 3410,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2023,
+      "format": "ONA",
+      "description": "Cheng Xiaoshi by chance meets Lu Guang, a person possessing super powers, and awakens to his own special ability.\nIn order to save the Time Photo Studio which is on the verge of closing down, the two of them start to cooperate in using their super powers to enter photos of customers to complete their commissions.\n<br><br>\nHowever, the appearance of a mysterious killer shatters the peace, Lu Guang's condition is still unknown and Qiao Ling has also become entangled in the conspiracy. Faced with all this, how will Cheng Xiaoshi solve the situation?\n<br><br>\n(Source: bilibili, translated)",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/136484",
+      "startDate": {
+        "year": 2023,
+        "month": 7,
+        "day": 14
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio LAN"
+          },
+          {
+            "name": "Pb Animation"
+          },
+          {
+            "name": "CMC Media"
+          }
+        ]
+      }
+    },
+    {
+      "id": 151514,
+      "idMal": 52215,
+      "title": {
+        "romaji": "Chi. Chikyuu no Undou ni Tsuite",
+        "english": "Orb: On the Movements of the Earth",
+        "native": "チ。-地球の運動について-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151514-Y0d82Ah2ZOHX.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151514-Y0d82Ah2ZOHX.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 130083,
+      "favourites": 7447,
+      "episodes": 25,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2024,
+      "format": "TV",
+      "description": "The setting is 15th-century Europe. It was a time when heretical ideas lead those to who possessed such a mindset to being burned at the stake for their beliefs.<br><br>\n\nThe protagonist, Rafał, a child prodigy, is expected to major in theology, the most important subject at the time, at the university where he plans to skip a grade. One day, however, he comes across a mysterious man, and is now studying a possible \"truth\" in the midst of heretical thought!<br><br>\n(Source: Shogakukan, translated)",
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "siteUrl": "https://anilist.co/anime/151514",
+      "startDate": {
+        "year": 2024,
+        "month": 10,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 159322,
+      "idMal": 53998,
+      "title": {
+        "romaji": "BLEACH: Sennen Kessen-hen - Ketsubetsu-tan",
+        "english": "BLEACH: Thousand-Year Blood War - The Separation",
+        "native": "BLEACH 千年血戦篇-訣別譚-"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159322-Sp1GflRhE6Po.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159322-Sp1GflRhE6Po.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 152152,
+      "favourites": 5595,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2023,
+      "format": "TV",
+      "description": "After a brutal surprise attack by the forces of Quincy King Yhwach, the resident Reapers of the Soul Society lick their wounds and mourn their losses. Many of the surviving Soul Reaper captains train to battle without their Bankai, the ultimate technique wielded by the fiercest warriors.\n<br><br>\nIn the previous assault, Ichigo Kurosaki narrowly managed to help fend off Yhwach's fearsome wrath. However, to ultimately defeat his godly adversary and save his allies, Ichigo must now undergo severe training that will push him beyond his physical, emotional, and mental limits.\n<br><br>\nThough Yhwach already holds the upper hand in this ongoing blood feud, he also successfully recruits Uryuu Ishida, Ichigo's close friend and rival, to be his successor. Yhwach strikes out once again at the weakened Soul Society, intent on finally obliterating his long-standing enemies. As Ichigo struggles to attain new power, the Soul Reaper captains fight for survival and borrowed time.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/159322",
+      "startDate": {
+        "year": 2023,
+        "month": 7,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Pierrot"
+          }
+        ]
+      }
+    },
+    {
+      "id": 182587,
+      "idMal": 60058,
+      "title": {
+        "romaji": "[Oshi no Ko] 3rd Season",
+        "english": "OSHI NO KO Season 3",
+        "native": "【推しの子】第3期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182587-fsU8LOjmd7oj.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182587-fsU8LOjmd7oj.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 116687,
+      "favourites": 3972,
+      "episodes": 11,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "The story enters a new stage.\n<br><br>\nIt's been six months since \"POP IN 2\" was released. Thanks to MEM-Cho's hard work, B-Komachi is about to get their major break. Aqua is a multi-talented entertainer, and Akane's career as a talented actress is going smoothly. Meanwhile, Kana lost the cheerfulness she once had. To track down the truth behind Ai and Goro's deaths, Ruby keeps rising in the entertainment world—using lies as a weapon.\n<br><br>\n(Source: Crunchyroll)\n<br><br>\n<i>Note: The last episode has an extended runtime of ~54 minutes.</i>",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/182587",
+      "startDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 14
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Doga Kobo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 195240,
+      "idMal": 61930,
+      "title": {
+        "romaji": "Uma Musume: Cinderella Gray Part 2",
+        "english": "Umamusume: Cinderella Gray 2nd Cour",
+        "native": "ウマ娘 シンデレラグレイ 第2クール"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195240-hKcmllV6YHQT.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195240-hKcmllV6YHQT.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 31653,
+      "favourites": 1425,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2025,
+      "format": "TV",
+      "description": "Hailing from the humble countryside, Oguri Cap has turned the racing world on its head. Her rampage through the national race scene seemed unstoppable... until it wasn't. Tamamo Cross, the current peak of racing, has bested the Beast and declared Oguri Cap her rival. <br><br>\n\nBut Oguri Cap can't afford to keep her attention on Tamamo Cross alone. One by one, racers from all over the world arrive in Japan, ready to demonstrate their own prowess. Up against the best the world has to offer, our ashen racer will need to reach beyond her limits if she wants to stand a chance… Keep those eyes peeled—a Cinderella story full of twists and turns lies ahead!<br><br>\n\n(Source: It's Anime powered by REMOW)",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/195240",
+      "startDate": {
+        "year": 2025,
+        "month": 10,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "CygamesPictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": 166216,
+      "idMal": 55690,
+      "title": {
+        "romaji": "Boku no Kokoro no Yabai Yatsu 2nd Season",
+        "english": "The Dangers in My Heart Season 2",
+        "native": "僕の心のヤバイやつ 第2期"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166216-vCMkF4e3x5FB.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166216-vCMkF4e3x5FB.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 110175,
+      "favourites": 6059,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2024,
+      "format": "TV",
+      "description": "After an eventful winter break, Kyoutarou Ichikawa and Anna Yamada reunite with a stronger bond. They continue to grow in their own ways, with Yamada taking on more challenging photoshoots and Ichikawa maturing both physically and emotionally as he tackles his affections for Yamada. However, spending time together outside of school allows for their relationship to deepen, and it becomes increasingly difficult to deny their budding romantic feelings.\n<br><br>\nGrappling with these unexpected and new emotions, Ichikawa and Yamada realize that, with the passage of time, their relationship is bound to change—and they must ultimately decide whether they wish to remain close friends or finally become a couple.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/166216",
+      "startDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shin-Ei Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 174788,
+      "idMal": 58125,
+      "title": {
+        "romaji": "Look Back",
+        "english": "LOOK BACK",
+        "native": "ルックバック"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174788-9LsUnn0oEppv.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174788-9LsUnn0oEppv.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 131518,
+      "favourites": 8981,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2024,
+      "format": "MOVIE",
+      "description": "Ayumu Fujino is a fourth grader who draws a manga strip for the school newspaper. Her art makes her the star of the class, but one day she's told that Kyomoto, a student who refuses to come to school, would also like to submit a manga for the paper...\n<br><br>\n(Source: MANGA Plus, edited)",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/174788",
+      "startDate": {
+        "year": 2024,
+        "month": 6,
+        "day": 28
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Durian"
+          }
+        ]
+      }
+    },
+    {
+      "id": 126403,
+      "idMal": 44074,
+      "title": {
+        "romaji": "Shiguang Dailiren",
+        "english": "Link Click",
+        "native": "时光代理人"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx126403-BfVSRzWUtVFW.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx126403-BfVSRzWUtVFW.png"
+      },
+      "averageScore": 86,
+      "popularity": 182832,
+      "favourites": 11525,
+      "episodes": 11,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2021,
+      "format": "ONA",
+      "description": "In a corner of a bustling city, there is a small shop called \"Time Photo Studio\"  operating as usual. Although the entrance looks abandoned, it's actually run by two men with special abilities: Cheng Xiaoshi and Lu Guang. In order to fulfil customers' requests, Lu Guang and Cheng Xiaoshi work together and use their special abilities to enter photos. However, things don't go as planned...\n<br><br>\n(Source: bilibili, translated)\n<br><br>\n<i>Note: The final episode aired with a runtime of ~31 minutes.</i>",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "siteUrl": "https://anilist.co/anime/126403",
+      "startDate": {
+        "year": 2021,
+        "month": 4,
+        "day": 30
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio LAN"
+          }
+        ]
+      }
+    },
+    {
+      "id": 173533,
+      "idMal": 57864,
+      "title": {
+        "romaji": "Monogatari Series: Off & Monster Season",
+        "english": "MONOGATARI Series: OFF & MONSTER Season",
+        "native": "〈物語〉シリーズ オフ&モンスターシーズン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173533-9DN3nHtT2FBm.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173533-9DN3nHtT2FBm.png"
+      },
+      "averageScore": 86,
+      "popularity": 43652,
+      "favourites": 1236,
+      "episodes": 14,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2024,
+      "format": "ONA",
+      "description": "The sequel to the 'Final Season' story arc of the <i>Monogatari</i> series.<br><br>\n\n<i>From the past to the future, their story continues. </i><br><br>\n\nNow that he has graduated from high school, Koyomi Araragi’s story ends here. His story is truly over now, but the stories of the girls Koyomi saved - their stories - are not over yet.<br><br>\n\nThis is the prequel or sequel to their stories and their struggles.<br><br>\n\n(Source: Monogatari Series USA Official Website)",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/173533",
+      "startDate": {
+        "year": 2024,
+        "month": 7,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Shaft"
+          }
+        ]
+      }
+    },
+    {
+      "id": 178789,
+      "idMal": 59193,
+      "title": {
+        "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+        "english": "Mushoku Tensei: Jobless Reincarnation Season 3",
+        "native": "無職転生Ⅲ ～異世界行ったら本気だす～"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178789-hNXjKFzUq7mk.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178789-hNXjKFzUq7mk.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 181565,
+      "favourites": 7313,
+      "episodes": 14,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "The third season of <i>Mushoku Tensei: Isekai Ittara Honki Dasu</i>.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "siteUrl": "https://anilist.co/anime/178789",
+      "startDate": {
+        "year": 2026,
+        "month": 7,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Bind"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "idMal": 1,
+      "title": {
+        "romaji": "Cowboy Bebop",
+        "english": "Cowboy Bebop",
+        "native": "カウボーイビバップ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1-GCsPm7waJ4kS.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1-GCsPm7waJ4kS.png"
+      },
+      "averageScore": 86,
+      "popularity": 479476,
+      "favourites": 32736,
+      "episodes": 26,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 1998,
+      "format": "TV",
+      "description": "Enter a world in the distant future, where Bounty Hunters roam the solar system. Spike and Jet, bounty hunting partners, set out on journeys in an ever struggling effort to win bounty rewards to survive.<br><br>\nWhile traveling, they meet up with other very interesting people. Could Faye, the beautiful and ridiculously poor gambler, Edward, the computer genius, and Ein, the engineered dog be a good addition to the group?",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/1",
+      "startDate": {
+        "year": 1998,
+        "month": 4,
+        "day": 3
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Sunrise"
+          }
+        ]
+      }
+    },
+    {
+      "id": 199,
+      "idMal": 199,
+      "title": {
+        "romaji": "Sen to Chihiro no Kamikakushi",
+        "english": "Spirited Away",
+        "native": "千と千尋の神隠し"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199-sWefXJvXkDOb.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199-sWefXJvXkDOb.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 492749,
+      "favourites": 23024,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2001,
+      "format": "MOVIE",
+      "description": "On the way to their new home, 10-year-old Chihiro Ogino's family stumbles upon a deserted theme park. Intrigued, the family investigates the park, though unbeknownst to them, it is secretly inhabited by spirits who sleep by day and appear at night. When Chihiro's mother and father eat food from a restaurant in the street, angry spirits turn them into pigs. Furthermore, a wide sea has appeared between the spirit world and the human one, trapping Chihiro, the sole human, in a land of spirits. Luckily for her though, a mysterious boy named Haku appears, claiming to know her from the past. Under his instructions, Chihiro secures a job in the bathhouse where Haku works. With only her courage and some new found friends to aid her, Chihiro embarks on a journey to turn her parents back to their original forms and return home.\n",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/199",
+      "startDate": {
+        "year": 2001,
+        "month": 7,
+        "day": 20
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Ghibli"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3297,
+      "idMal": 3297,
+      "title": {
+        "romaji": "ARIA The ORIGINATION",
+        "english": "ARIA The ORIGINATION",
+        "native": "ARIA The ORIGINATION"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3297-FHuyO7uiefNg.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx3297-FHuyO7uiefNg.png"
+      },
+      "averageScore": 86,
+      "popularity": 37308,
+      "favourites": 2020,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2008,
+      "format": "TV",
+      "description": "In Neo Venezia, Akari, Aika, and Alice continue to work diligently toward the day they become full-fledged Prima Undine (a professional tour guide gondolier). The girls have come far since they began their training, and they are slowly forming their own distinctive styles as tour guides for the city.<br><br>\nOn the long journey towards their goal, the girls have relied on the advice of their seniors from their respective companies: the patient and understanding Alicia from Aria Company, the strict and proper Akira from Himeya Company, and the clumsy yet caring Athena from Orange Planet Company.<br><br>\nWill the girls be able to blend the advice from their mentors with their personally acquired knowledge of Neo Venezia to become praiseworthy Prima Undines?<br><br>\nWelcome once more to Neo Venezia; the city that personifies warmth and tranquility.\n",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/3297",
+      "startDate": {
+        "year": 2008,
+        "month": 1,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Hal Film Maker"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20607,
+      "idMal": 22135,
+      "title": {
+        "romaji": "Ping Pong THE ANIMATION",
+        "english": "Ping Pong the Animation",
+        "native": "ピンポン THE ANIMATION"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20607-fIOxVISIl0HY.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20607-fIOxVISIl0HY.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 127770,
+      "favourites": 9945,
+      "episodes": 11,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2014,
+      "format": "TV",
+      "description": "Tsukimoto Makoto (nicknamed Smile) is a quiet high-schooler who's been friends with the loud and energetic Hoshino Yukata (nicknamed Peko). They're both in the table tennis club and are very good at it, though Smile's personality prevents him from winning against Peko. The club teacher however notices Smile's talent and tries to make him gain some sportive tenacity.<br>\n<br>\n(Source: Anime News Network)",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/20607",
+      "startDate": {
+        "year": 2014,
+        "month": 4,
+        "day": 11
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Tatsunoko Production"
+          }
+        ]
+      }
+    },
+    {
+      "id": 99147,
+      "idMal": 35760,
+      "title": {
+        "romaji": "Shingeki no Kyojin Season 3",
+        "english": "Attack on Titan Season 3",
+        "native": "進撃の巨人 Season３"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99147-AiPDD8cwlCfi.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx99147-AiPDD8cwlCfi.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 705557,
+      "favourites": 20372,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2018,
+      "format": "TV",
+      "description": "Eren and his companions in the 104th are assigned to the newly-formed Levi Squad, whose assignment is to keep Eren and Historia safe given Eren's newly-discovered power and Historia's knowledge and pedigree. Levi and Erwin have good reason to be concerned, because the priest of the Church that Hanji had hidden away was found tortured to death, making it clear that the Military Police are involved with the cover-up. Things get more harrowing when the MPs make a move on Erwin and the Levi Squad narrowly avoids capture. Eren is also having problems with his Titan transformation, and a deadly killer has been hired to secure Eren and Historia, one Levi knows all too well from his youth.<br>\n<br>\n(Source: Anime News Network)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "siteUrl": "https://anilist.co/anime/99147",
+      "startDate": {
+        "year": 2018,
+        "month": 7,
+        "day": 23
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "WIT STUDIO"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7311,
+      "idMal": 7311,
+      "title": {
+        "romaji": "Suzumiya Haruhi no Shoushitsu",
+        "english": "The Disappearance of Haruhi Suzumiya",
+        "native": "涼宮ハルヒの消失"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7311-9Mfc1YRHwCCW.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx7311-9Mfc1YRHwCCW.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 151213,
+      "favourites": 7174,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2010,
+      "format": "MOVIE",
+      "description": "It is mid-December, and SOS Brigade chief Haruhi Suzumiya announces that the Brigade is going to hold a Christmas party in their clubroom, with Japanese hotpot for dinner. The brigade members Kyon, Yuki Nagato, Mikuru Asahina and Itsuki Koizumi start preparing everything for the party, such as costumes and decorations. But a couple of days later, Kyon arrives at school only to find that Haruhi is missing. Not only that, but Mikuru claims she has never known Kyon before, Koizumi is also missing, and Yuki has become the sole member of the literature club. The SOS Brigade seems to have never existed, nor has Haruhi Suzumiya. No one in the school has ever heard about her... except for Kyon.<br><br>\n(Source: Anime News Network)",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/7311",
+      "startDate": {
+        "year": 2010,
+        "month": 2,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20595,
+      "idMal": 21939,
+      "title": {
+        "romaji": "Mushishi Zoku Shou",
+        "english": "MUSHI-SHI The Next Passage",
+        "native": "蟲師 続章"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20595-HcUeaAnvaUhM.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20595-HcUeaAnvaUhM.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 69242,
+      "favourites": 1108,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2014,
+      "format": "TV",
+      "description": "They existed long before anyone can remember. They are simple and strange in nature, not resembling any other plant or animal in this world. In ancient times, people revered these bizarre creatures and called them \"Mushi.\"<br>\n<br>\nPeople once again began to believe in the existence of these \"Mushi\" when they began affecting their lives in inexplicable ways.<br>\n<br>\nThe one who connects the world of \"Mushi\" to the world of humans—they were called the \"Mushi-shi.\"<br>\n<br>\nAll life exists not to hinder others in this world.<br>\n<br>\nThey are simply there to live as they were meant to.<br>\n<br>\n(Source: Aniplex of America)",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/20595",
+      "startDate": {
+        "year": 2014,
+        "month": 4,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Artland"
+          }
+        ]
+      }
+    },
+    {
+      "id": 127976,
+      "idMal": 50399,
+      "title": {
+        "romaji": "Tian Guan Ci Fu 2",
+        "english": "Heaven Official's Blessing Season 2",
+        "native": "天官赐福 第二季"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127976-zmag82H3ygcI.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127976-zmag82H3ygcI.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 26052,
+      "favourites": 1366,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2023,
+      "format": "ONA",
+      "description": "Although most gods in the heavenly realm avoid dealing with the forgotten god Xie Lian, Heavenly Emperor Jun Wu holds him in good graces. Xie Lian's luck is otherwise terrible, and adding to his troubles, the gods seem to suspect that Xie Lian's recent companion was the dreaded Ghost King Hua Cheng. Despite what others may think of him, Xie Lian fondly recalls Hua Cheng's promise: the next time they meet, Hua Cheng will appear in his true form.\n<br><br>\nJun Wu informs Xie Lian of the unsettling news that a god's distress signal was seen coming from the Ghost City—the most prosperous place in the ghost realm, where the only law is Hua Cheng himself. As Xie Lian has no qualms about stepping into Hua Cheng's territory, he infiltrates the city to locate the lost god. There, the genuine Hua Cheng is already waiting. He is the most feared being across the three realms, yet before Xie Lian, his arrogance erodes. Without revealing the reason for his generosity, he spares no power or means to ease the burdens of Xie Lian's endlessly unfortunate past.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "siteUrl": "https://anilist.co/anime/127976",
+      "startDate": {
+        "year": 2023,
+        "month": 10,
+        "day": 18
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Red Dog Culture House"
+          }
+        ]
+      }
+    },
+    {
+      "id": 172463,
+      "idMal": 57658,
+      "title": {
+        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+        "english": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+        "native": "呪術廻戦 死滅回游 前編"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172463-LnXqHzt74SJL.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172463-LnXqHzt74SJL.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 278409,
+      "favourites": 9613,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2026,
+      "format": "TV",
+      "description": "After the Shibuya Incident, a deadly jujutsu battle known as the Culling Game orchestrated by Noritoshi Kamo erupts across ten colonies in Japan.<br><br>\nHaunted by guilt over the mass killings in Shibuya and wary of Sukuna’s interest in Fushiguro, Itadori chooses not to return to Jujutsu High. Instead, he teams up with Choso to exorcise the countless cursed spirits unleashed by Noritoshi Kamo.\nAmid this chaos, the Jujutsu Headquarters revokes Yuji Itadori’s suspended death sentence and appoints special-grade sorcerer Yuta Okkotsu as his executioner. <br><br>\nNewly awakened modern sorcerers and resurrected ancient ones,  now fighting as players in the Culling Game, collide with conflicting motives, driving the world once more toward an age ruled by jujutsu.<br><br>\n(Source: TOHO Animation)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/172463",
+      "startDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 9
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MAPPA"
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "idMal": 32,
+      "title": {
+        "romaji": "Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni",
+        "english": "Neon Genesis Evangelion: The End of Evangelion",
+        "native": "新世紀エヴァンゲリオン劇場版 Air/まごころを、君に"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx32-5JYsv0wc122I.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx32-5JYsv0wc122I.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 260567,
+      "favourites": 19922,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 1997,
+      "format": "MOVIE",
+      "description": "Shinji Ikari is left emotionally comatose after the death of a dear friend. With his son mentally unable to pilot the humanoid robot Evangelion Unit-01, Gendou Ikari's NERV races against the shadow organization SEELE to see who can enact their ultimate plan first. SEELE desires to create a godlike being by fusing their own souls into an Evangelion unit, while Gendou wishes to revert all of humanity into one primordial being so that he can be reunited with Yui, his deceased wife.\n<br><br>\nSEELE unleashes its military forces in a lethal invasion of NERV headquarters. As SEELE's forces cut down NERV's scientists and security personnel, Asuka Langley Souryuu pilots Evangelion Unit-02 in a desperate last stand against SEELE's heaviest weaponry.\n<br><br>\nThe battle rages on, and a depressed Shinji hides deep within NERV's headquarters. With the fate of the world resting in Shinji's hands, Captain Misato Katsuragi hunts for the teenage boy as society crumbles around them.\n<br><br>\n(Source: MAL Rewrite)\n<br><br>\n<i>Note: Alternate version of the Shin Seiki Evangelion ending, which either supplements or replaces episodes 25 and 26, depending on how they are viewed.</i>",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/32",
+      "startDate": {
+        "year": 1997,
+        "month": 7,
+        "day": 19
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "GAINAX"
+          },
+          {
+            "name": "Production I.G"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5258,
+      "idMal": 5258,
+      "title": {
+        "romaji": "Hajime no Ippo: New Challenger",
+        "english": "Hajime no Ippo: The Fighting! New Challenger",
+        "native": "はじめの一歩 New Challenger"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5258-Qn6GBiSY57iT.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5258-Qn6GBiSY57iT.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 63466,
+      "favourites": 1552,
+      "episodes": 26,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2009,
+      "format": "TV",
+      "description": "Ippo Makunouchi continues his boxing career and his goal on knowing the meaning of being strong, and the desire on fighting his idol Ichiro Miyata once again. Along him are pro boxers Takamura, Aoki and Kimura that each one of them aspire to their own dreams.\n<br><br>\n(Source: Anime News Network)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/5258",
+      "startDate": {
+        "year": 2009,
+        "month": 1,
+        "day": 6
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "MADHOUSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": 20992,
+      "idMal": 28891,
+      "title": {
+        "romaji": "Haikyuu!! 2nd Season",
+        "english": "HAIKYU!! 2nd Season",
+        "native": "ハイキュー!! セカンドシーズン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20992-aHgNbcalVEqk.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20992-aHgNbcalVEqk.png"
+      },
+      "averageScore": 86,
+      "popularity": 407237,
+      "favourites": 12781,
+      "episodes": 25,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2015,
+      "format": "TV",
+      "description": "Following their participation at the Inter-High, the Karasuno High School volleyball team attempts to refocus their efforts, aiming to conquer the Spring tournament instead.\n<br><br>\nWhen they receive an invitation from long-standing rival Nekoma High, Karasuno agrees to take part in a large training camp alongside many notable volleyball teams in Tokyo and even some national level players. By playing with some of the toughest teams in Japan, they hope not only to sharpen their skills, but also come up with new attacks that would strengthen them. Moreover, Hinata and Kageyama attempt to devise a more powerful weapon, one that could possibly break the sturdiest of blocks.\n<br><br>\nFacing what may be their last chance at victory before the senior players graduate, the members of Karasuno's volleyball team must learn to settle their differences and train harder than ever if they hope to overcome formidable opponents old and new—including their archrival Aoba Jousai and its world-class setter Tooru Oikawa.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "siteUrl": "https://anilist.co/anime/20992",
+      "startDate": {
+        "year": 2015,
+        "month": 10,
+        "day": 4
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Production I.G"
+          }
+        ]
+      }
+    },
+    {
+      "id": 121467,
+      "idMal": 40434,
+      "title": {
+        "romaji": "Modao Zushi 3",
+        "english": "The Founder of Diabolism: Final Season",
+        "native": "魔道祖师 第三季"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx121467-Et0U1jXLfuYf.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx121467-Et0U1jXLfuYf.jpg"
+      },
+      "averageScore": 86,
+      "popularity": 25906,
+      "favourites": 1259,
+      "episodes": 12,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2021,
+      "format": "ONA",
+      "description": "Along an empty road in the rural countryside, Wei Wuxian and Lan Wangji stumble across a stone plaque that reads \"Yi City.\" Still on their quest to unravel the mystery behind the cursed severed arm, they venture into the deserted city to obtain further leads.\n<br><br>\nHowever, with the appearance of a mysterious new cultivator, the demonic arm investigation leads Wei Wuxian and Lan Wangji to a plot that threatens the cultivation world as they know it. The gravity of the new situation escalates when the two find it involves the chief cultivator of the renowned Lanling Jin Sect—Jin Guangyao.\n<br><br>\nAs the pair continue to piece together the crucial conspiracies of the cultivation history, their friends and colleagues grow suspicious of their motives. With the world against him, Wei Wuxian must prove he is not the demonic sorcerer people believe him to be to regain their trust and save the cultivation world from the sinister evil lurking within it.\n<br><br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/121467",
+      "startDate": {
+        "year": 2021,
+        "month": 8,
+        "day": 7
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "B.CMAY PICTURES"
+          }
+        ]
+      }
+    },
+    {
+      "id": 164117,
+      "idMal": 55016,
+      "title": {
+        "romaji": "Idol",
+        "english": "Idol",
+        "native": "アイドル"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164117-PW0VR0S1nsba.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx164117-PW0VR0S1nsba.png"
+      },
+      "averageScore": 86,
+      "popularity": 25490,
+      "favourites": 843,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": null,
+      "seasonYear": null,
+      "format": "MUSIC",
+      "description": "Music video directed by Naoya Nakayama for the song <i>Idol</i> by YOASOBI. The song is based on the original novel \"45510\" written by Aka Akasaka.<br><br>\n\n<i>Note: The song featured in this music video also serves as the opening theme of the anime [Oshi no Ko]. There exists two versions of this video; the first being a Japanese version uploaded on April 12, 2023 and an English version of the song also titled \"Idol\" by YOASOBI, which was uploaded on May 26, 2023.</i>",
+      "genres": [
+        "Psychological"
+      ],
+      "siteUrl": "https://anilist.co/anime/164117",
+      "startDate": {
+        "year": 2023,
+        "month": 4,
+        "day": 12
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Doga Kobo"
+          }
+        ]
+      }
+    },
+    {
+      "id": 120377,
+      "idMal": 42310,
+      "title": {
+        "romaji": "Cyberpunk: Edgerunners",
+        "english": "Cyberpunk: Edgerunners",
+        "native": "サイバーパンク エッジランナーズ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx120377-ayZPoxiWt4Li.jpg"
+      },
+      "averageScore": 85,
+      "popularity": 417462,
+      "favourites": 32555,
+      "episodes": 10,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2022,
+      "format": "ONA",
+      "description": "<i>Cyberpunk: Edgerunners</i> tells a standalone, 10-episode story about a street kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an edgerunner—a mercenary outlaw also known as a cyberpunk.<br>\n<br>\n(Source: CD PROJEKT RED)<br>\n<br>\n<i>Note: The first episode received a pre-screening at Anime Expo on July 2, 2022. The first 3 dubbed episodes were streamed on Twitch as part of a co-stream promotion on September 12, a day before the show’s premiere.</i>",
+      "genres": [
+        "Action",
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/120377",
+      "startDate": {
+        "year": 2022,
+        "month": 9,
+        "day": 13
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "TRIGGER"
+          }
+        ]
+      }
+    },
+    {
+      "id": 142329,
+      "idMal": 47778,
+      "title": {
+        "romaji": "Kimetsu no Yaiba: Yuukaku-hen",
+        "english": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+        "native": "鬼滅の刃 遊郭編"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142329-kET1PIXJv2eW.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx142329-kET1PIXJv2eW.jpg"
+      },
+      "averageScore": 85,
+      "popularity": 499714,
+      "favourites": 17268,
+      "episodes": 11,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2022,
+      "format": "TV",
+      "description": "After visiting the Rengoku residence, Tanjirou and his comrades volunteer for a mission within the Entertainment District, a place where desires are sold and demons dwell. They journey alongside the flashy Sound Hashira, Tengen Uzui, in search of a monstrous foe terrorizing the town. Sworn to slay creatures of the night, the hunt continues.\n<br><br>\n(Source: Funimation)\n<br><br>\n<i>Note:<br>\n- The first episode aired with a runtime of ~47 minutes.<br>\n- The last episode aired with a runtime of ~33 minutes.</i>",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/142329",
+      "startDate": {
+        "year": 2021,
+        "month": 12,
+        "day": 5
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "ufotable"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21519,
+      "idMal": 32281,
+      "title": {
+        "romaji": "Kimi no Na wa.",
+        "english": "Your Name.",
+        "native": "君の名は。"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21519-SUo3ZQuCbYhJ.png"
+      },
+      "averageScore": 85,
+      "popularity": 733812,
+      "favourites": 44014,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SUMMER",
+      "seasonYear": 2016,
+      "format": "MOVIE",
+      "description": "Mitsuha Miyamizu, a high school girl, yearns to live the life of a boy in the bustling city of Tokyo—a dream that stands in stark contrast to her present life in the countryside. Meanwhile in the city, Taki Tachibana lives a busy life as a high school student while juggling his part-time job and hopes for a future in architecture.<br>\n<br>\nOne day, Mitsuha awakens in a room that is not her own and suddenly finds herself living the dream life in Tokyo—but in Taki's body! Elsewhere, Taki finds himself living Mitsuha's life in the humble countryside. In pursuit of an answer to this strange phenomenon, they begin to search for one another.<br>\n<br>\n<i>Kimi no Na wa.</i> revolves around Mitsuha and Taki's actions, which begin to have a dramatic impact on each other's lives, weaving them into a fabric held together by fate and circumstance.<br>\n<br>\n(Source: MAL Rewrite)",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "siteUrl": "https://anilist.co/anime/21519",
+      "startDate": {
+        "year": 2016,
+        "month": 8,
+        "day": 26
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "CoMix Wave"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21827,
+      "idMal": 33352,
+      "title": {
+        "romaji": "Violet Evergarden",
+        "english": "Violet Evergarden",
+        "native": "ヴァイオレット・エヴァーガーデン"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21827-ubzq619ZA2E9.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21827-ubzq619ZA2E9.png"
+      },
+      "averageScore": 85,
+      "popularity": 561534,
+      "favourites": 37951,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2018,
+      "format": "TV",
+      "description": "A certain point in time, in the continent of Telesis. The great war which divided the continent into North and South has ended after four years, and the people are welcoming a new generation. Violet Evergarden, a young girl formerly known as “the weapon”, has left the battlefield to start a new life at CH Postal Service. There, she is deeply moved by the work of “Auto Memories Dolls”, who carry people's thoughts and convert them into words. Violet begins her journey as an Auto Memories Doll, and comes face to face with various people's emotions and differing shapes of love. There are words Violet heard on the battlefield, which she cannot forget. These words were given to her by someone she holds dear, more than anyone else. She does not yet know their meaning but she searches to find it.<br>\n<br>\n(Source: Anime News Network)",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "siteUrl": "https://anilist.co/anime/21827",
+      "startDate": {
+        "year": 2018,
+        "month": 1,
+        "day": 11
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kyoto Animation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 155227,
+      "idMal": 53223,
+      "title": {
+        "romaji": "Kingdom 5th Season",
+        "english": "Kingdom Season 5",
+        "native": "キングダム 第5シリーズ"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx155227-ZEAyBcZjSeet.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155227-ZEAyBcZjSeet.jpg"
+      },
+      "averageScore": 85,
+      "popularity": 16365,
+      "favourites": 432,
+      "episodes": 13,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2024,
+      "format": "TV",
+      "description": "The fifth season of <i>Kingdom</i>.",
+      "genres": [
+        "Action"
+      ],
+      "siteUrl": "https://anilist.co/anime/155227",
+      "startDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 14
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Pierrot"
+          },
+          {
+            "name": "Studio Signpost"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3786,
+      "idMal": 3786,
+      "title": {
+        "romaji": "Shin Evangelion Movie:||",
+        "english": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+        "native": "シン・エヴァンゲリオン劇場版:||"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3786-Tpt9iM72dxTv.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx3786-Tpt9iM72dxTv.jpg"
+      },
+      "averageScore": 85,
+      "popularity": 120466,
+      "favourites": 7156,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2021,
+      "format": "MOVIE",
+      "description": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka, and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each of them live a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion. Finally, the Human Instrumentality Project is set in motion, and WILLE makes one last grueling stand to prevent the Final Impact.\n<br><br>\n<i>Note: Exists in several versions, as denoted by the version number:<br>\n• <b>3.0+1.0</b>: March 8, 2021 - Original theatrical release<br>\n•  <b>3.0+1.01</b>: June 12, 2021 - A second theatrical release which features updated cuts of various scenes while not changing the overall story of the film.<br>\n•  <b>3.0+1.11</b>: March 8, 2023 - A home media release scheduled for the film's two-year anniversary.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/3786",
+      "startDate": {
+        "year": 2021,
+        "month": 3,
+        "day": 8
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Khara"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4565,
+      "idMal": 4565,
+      "title": {
+        "romaji": "Tengen Toppa Gurren Lagann: Lagann-hen",
+        "english": "Gurren Lagann The Movie: The Lights in the Sky are Stars",
+        "native": "天元突破グレンラガン 螺巌篇"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx4565-FbFYEBTJSPyr.png",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx4565-FbFYEBTJSPyr.png"
+      },
+      "averageScore": 85,
+      "popularity": 54768,
+      "favourites": 1367,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "SPRING",
+      "seasonYear": 2009,
+      "format": "MOVIE",
+      "description": "Seven years have passed after the battle of Teppelin... Humans have since reclaimed the surface of the earth and enjoy an unprecedented period of peace and prosperity. However, humanity's increasing population growth triggers the sudden emergence of an unknown, powerful enemy.<br><br>\nThe fearsome, manipulative power of the mysterious Anti-Spiral proves too overwhelming for humans to even fight back. When everyone becomes desperate and loses hope, Team Dai-Gurren members reunite to stand up once again!\n<br><br>\n(Source: Official US Website)",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/4565",
+      "startDate": {
+        "year": 2009,
+        "month": 4,
+        "day": 22
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "GAINAX"
+          }
+        ]
+      }
+    },
+    {
+      "id": 100643,
+      "idMal": 36862,
+      "title": {
+        "romaji": "Made in Abyss: Fukaki Tamashii no Reimei",
+        "english": "Made in Abyss: Dawn of the Deep Soul",
+        "native": "メイドインアビス 深き魂の黎明"
+      },
+      "coverImage": {
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100643-fPH9OgEKKvcI.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100643-fPH9OgEKKvcI.jpg"
+      },
+      "averageScore": 85,
+      "popularity": 167428,
+      "favourites": 5178,
+      "episodes": 1,
+      "status": "FINISHED",
+      "season": "WINTER",
+      "seasonYear": 2020,
+      "format": "MOVIE",
+      "description": "<i>Dawn of the Deep Soul</i> continues the epic adventure of plucky Riko and Reg who are joined by their new friend Nanachi. Together they descend into the Abyss’ treacherous fifth layer, the Sea of Corpses, and encounter the mysterious Bondrewd, a legendary White Whistle whose shadow looms over Nanachi’s troubled past. Bondrewd is ingratiatingly hospitable, but the brave adventurers know things are not always as they seem in the enigmatic Abyss...<br>\n<br>\n(Source: Sentai Filmworks)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "siteUrl": "https://anilist.co/anime/100643",
+      "startDate": {
+        "year": 2020,
+        "month": 1,
+        "day": 17
+      },
+      "studios": {
+        "nodes": [
+          {
+            "name": "Kinema Citrus"
+          }
+        ]
+      }
+    }
+  ]
+}
